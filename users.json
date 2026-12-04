@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "3907de36879c853b56a98006360042b1e8369357e7f24f719a705544ee73352c",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796387185.3218656
+  },
+  "dt40": {
+    "password": "3907de36879c853b56a98006360042b1e8369357e7f24f719a705544ee73352c",
+    "is_admin": true,
+    "credits": 16999999,
+    "guilds": [
+      {
+        "guild_id": "3105988604",
+        "clan_id": "3105988604",
+        "count": 4,
+        "region": "BD",
+        "at": 1796387239.8621905
+      }
+    ],
+    "created": 1796387192.576915
+  }
+}
