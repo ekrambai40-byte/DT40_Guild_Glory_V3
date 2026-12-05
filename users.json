@@ -1,6 +1,6 @@
 {
   "admin": {
-    "password": "3907de36879c853b56a98006360042b1e8369357e7f24f719a705544ee73352c",
+    "password": "ebfc2565fcf3cfd7f783e836d77408b171d47d590dfef5d1c43d347049efae5f",
     "is_admin": true,
     "credits": 999999,
     "guilds": [],
@@ -20,5 +20,12 @@
       }
     ],
     "created": 1796387192.576915
+  },
+  "nobra": {
+    "password": "ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796444667.1037712
   }
 }
