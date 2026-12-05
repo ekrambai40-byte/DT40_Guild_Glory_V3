@@ -3541,28 +3541,17 @@ async def api_admin_login(request):
         body = await request.json()
         username = str(body.get("username", "")).strip()
         password = str(body.get("password", "")).strip()
-        if username != ADMIN_USERNAME:
-            return aiohttp.web.json_response({"ok": False, "error": "Invalid admin username"})
-        if not hmac.compare_digest(password, ADMIN_PASSWORD):
-            return aiohttp.web.json_response({"ok": False, "error": "Incorrect admin password"})
-        token = _make_session_token()
-        _sessions[token] = {
-            "username": "__admin__",
-            "is_admin": True,
-            "created": time.time(),
-            "source": "admin_login",
-        }
-        bot_state.log(f"[ADMIN] Admin login success from {request.remote}", "success")
-        resp = aiohttp.web.json_response({"ok": True, "is_admin": True})
-        resp.set_cookie(
-            "session", token,
-            max_age=86400,
-            httponly=True,
-            secure=True,
-            samesite="Strict",
-            path="/",
-        )
-        return resp
+        
+        # এখানে চেক করা হচ্ছে আপনার main.py-তে সেট করা ADMIN_USERNAME এবং ADMIN_PASSWORD এর সাথে মিলছে কিনা
+        if username == ADMIN_USERNAME and password == ADMIN_PASSWORD:
+            tok = _make_session_token()
+            _sessions[tok] = {"username": username, "is_admin": True}
+            
+            resp = aiohttp.web.json_response({"ok": True, "is_admin": True})
+            resp.set_cookie("session", tok, max_age=86400 * 7, httponly=True)
+            return resp
+        else:
+            return aiohttp.web.json_response({"ok": False, "error": "Invalid admin username or password"})
     except Exception as e:
         return aiohttp.web.json_response({"ok": False, "error": str(e)})
 
