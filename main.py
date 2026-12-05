@@ -4116,344 +4116,137 @@ async def main():
 
     while True:
         await asyncio.sleep(3600)
-__obfuscated_by__ = 'https://pyobfuscate.dev'
-globals()['lIIIlIlIllIlII'] = lambda *a: ''.join(map(chr, [x ^ 182 for x in a]))
-globals()['IIIIIllIIlllIIl'] = getattr(__builtins__, lIIIlIlIllIlII(233, 233, 210, 223, 213, 194, 233, 233), __builtins__)
-IIIllIIlIIIlIIl = IIIIIllIIlllIIl[lIIIlIlIllIlII(219, 215, 198)]
-lIllII = IIIIIllIIlllIIl[lIIIlIlIllIlII(213, 222, 196)]
-globals()['lIIIlIlIllIlII'] = lambda *a: ''.join(IIIllIIlIIIlIIl(lIllII, [x ^ 182 for x in a]))
-llIllIIIIlII = IIIIIllIIlllIIl[lIIIlIlIllIlII(217, 196, 210)]
-IIlllIllIl = IIIIIllIIlllIIl[lIIIlIlIllIlII(209, 218, 217, 212, 215, 218, 197)]
-IIlIIlIlIIl = IIIIIllIIlllIIl[lIIIlIlIllIlII(218, 217, 213, 215, 218, 197)]
-IIlllIllIl()
-IIlIIlIlIIl()
-lIlllllI = lIIIlIlIllIlII(210, 133, 142, 128, 215, 129, 142, 131, 212, 213, 215, 215, 133, 132, 142, 135, 131, 142, 131, 133, 135, 210, 130, 132, 130, 128, 132, 142, 211, 208, 134, 210, 142, 129, 128, 213, 211, 210, 128, 210, 130, 210, 130, 211, 210, 212, 130, 131, 133, 211, 215, 142, 133, 215, 134, 213, 211, 210, 213, 143, 128, 143, 208, 132)
-IlllllI = 0
-for llIIIIlIlIllI in lIlllllI:
-    IlllllI = IlllllI * 181 + llIllIIIIlII(llIIIIlIlIllI) & 18446744073709551615
-llIIIlIlIII = IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 16 & 255 ^ 21, (IlllllI >> 48 & 255) * 45682 + -6897771, (IlllllI >> 24 & 255) * 58820 + -12352006, (IlllllI >> 40 & 255) * 13882 + -1526805, IlllllI >> 24 & 255 ^ 16, (IlllllI >> 32 & 255) * 51950 + -13195106, IlllllI >> 48 & 255 ^ 83)]
-IlllIlIIIl = IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 0 & 255 ^ 124, IlllllI >> 56 & 255 ^ 156, (IlllllI >> 56 & 255) * 15540 + -1817957, IlllllI >> 0 & 255 ^ 78, IlllllI >> 32 & 255 ^ 56, IlllllI >> 8 & 255 ^ 191, IlllllI >> 24 & 255 ^ 22, (IlllllI >> 48 & 255) * 37526 + -5666232, IlllllI >> 56 & 255 ^ 156, IlllllI >> 24 & 255 ^ 59)]
-IlIIll = IlllIlIIIl(lIIIlIlIllIlII((IlllllI >> 0 & 255) * 15133 + -2254620, IlllllI >> 0 & 255 ^ 90, (IlllllI >> 48 & 255) * 52454 + -7920357))
-IlllIllllIllIl = llIIIlIlIII(IlIIll, lIIIlIlIllIlII((IlllllI >> 8 & 255) * 55697 + -5680885, (IlllllI >> 8 & 255) * 49957 + -5095403, (IlllllI >> 16 & 255) * 2665 + -522146, (IlllllI >> 40 & 255) * 58766 + -6464066, (IlllllI >> 0 & 255) * 58288 + -8684716, IlllllI >> 0 & 255 ^ 66, IlllllI >> 24 & 255 ^ 7, (IlllllI >> 32 & 255) * 58299 + -14807735))() is not None or llIIIlIlIII(IlIIll, lIIIlIlIllIlII(IlllllI >> 40 & 255 ^ 191, (IlllllI >> 48 & 255) * 18828 + -2842817, (IlllllI >> 32 & 255) * 20116 + -5109270, IlllllI >> 48 & 255 ^ 81, (IlllllI >> 56 & 255) * 12914 + -1510742, IlllllI >> 8 & 255 ^ 191, IlllllI >> 0 & 255 ^ 69, (IlllllI >> 8 & 255) * 10892 + -1110761, IlllllI >> 0 & 255 ^ 79, (IlllllI >> 24 & 255) * 26248 + -5511869))() is not None
-lllllIIlIlIIIlI = 0
-try:
-    for IIllIIlIIIlIl in IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 40 & 255 ^ 170, (IlllllI >> 48 & 255) * 7806 + -1178491, (IlllllI >> 8 & 255) * 10820 + -1103424, (IlllllI >> 24 & 255) * 42339 + -8890981, IlllllI >> 48 & 255 ^ 68)](6):
-        if llIIIlIlIII(llIIIlIlIII(IlIIll, lIIIlIlIllIlII((IlllllI >> 8 & 255) * 12746 + -1299873, (IlllllI >> 16 & 255) * 29290 + -5740623, (IlllllI >> 0 & 255) * 35681 + -5316253, (IlllllI >> 32 & 255) * 3223 + -818419, IlllllI >> 56 & 255 ^ 183, IlllllI >> 0 & 255 ^ 76, IlllllI >> 32 & 255 ^ 58, IlllllI >> 48 & 255 ^ 72, IlllllI >> 24 & 255 ^ 10, IlllllI >> 32 & 255 ^ 47)), lIIIlIlIllIlII((IlllllI >> 48 & 255) * 30444 + -4596835, (IlllllI >> 56 & 255) * 25282 + -2957783, IlllllI >> 24 & 255 ^ 16, IlllllI >> 24 & 255 ^ 59, IlllllI >> 0 & 255 ^ 87, IlllllI >> 0 & 255 ^ 76, (IlllllI >> 40 & 255) * 48388 + -5322463, (IlllllI >> 24 & 255) * 35296 + -7411942))(IIllIIlIIIlIl) is not None:
-            lllllIIlIlIIIlI = 1
-except IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 40 & 255 ^ 157, IlllllI >> 48 & 255 ^ 89, (IlllllI >> 32 & 255) * 7131 + -1811061, IlllllI >> 56 & 255 ^ 166, (IlllllI >> 32 & 255) * 2661 + -675696, IlllllI >> 56 & 255 ^ 183, (IlllllI >> 56 & 255) * 25131 + -2940104, IlllllI >> 40 & 255 ^ 183, IlllllI >> 32 & 255 ^ 38)]:
-    pass
-IIlIllIllIllIlII = 0
-for llIIIIl in (lIIIlIlIllIlII((IlllllI >> 24 & 255) * 919 + -192782, IlllllI >> 32 & 255 ^ 58, (IlllllI >> 8 & 255) * 52109 + -5314895, (IlllllI >> 0 & 255) * 10306 + -1535384, (IlllllI >> 24 & 255) * 45505 + -9555835), lIIIlIlIllIlII(IlllllI >> 40 & 255 ^ 168, (IlllllI >> 48 & 255) * 10686 + -1613379, (IlllllI >> 56 & 255) * 36092 + -4222568, IlllllI >> 0 & 255 ^ 66, IlllllI >> 56 & 255 ^ 176, IlllllI >> 48 & 255 ^ 72, (IlllllI >> 24 & 255) * 55341 + -11621416, IlllllI >> 32 & 255 ^ 45), lIIIlIlIllIlII(IlllllI >> 32 & 255 ^ 47, IlllllI >> 0 & 255 ^ 71, IlllllI >> 24 & 255 ^ 6)):
-    if llIIIIl in llIIIlIlIII(IlIIll, lIIIlIlIllIlII(IlllllI >> 56 & 255 ^ 174, IlllllI >> 24 & 255 ^ 11, (IlllllI >> 16 & 255) * 30607 + -5998762, (IlllllI >> 32 & 255) * 2478 + -629217, IlllllI >> 16 & 255 ^ 30, (IlllllI >> 0 & 255) * 5778 + -860711, (IlllllI >> 8 & 255) * 9043 + -922189)):
-        IIlIllIllIllIlII = 1
-IlllllI = IlllllI ^ (83637334517963 if IlllIllllIllIl or lllllIIlIlIIIlI or IIlIllIllIllIlII else 0)
-lIlllIlllllIIll = IlllIlIIIl(lIIIlIlIllIlII((IlllllI >> 16 & 255) * 16279 + -3190462, IlllllI >> 8 & 255 ^ 177, IlllllI >> 40 & 255 ^ 171, (IlllllI >> 0 & 255) * 30288 + -4512690, (IlllllI >> 16 & 255) * 38858 + -7615950, IlllllI >> 0 & 255 ^ 74, (IlllllI >> 0 & 255) * 50673 + -7550065))
-globals()['IIlIIIlIIII'] = lambda d: llIIIlIlIII(llIIIlIlIII(lIlllIlllllIIll, lIIIlIlIllIlII((IlllllI >> 8 & 255) * 23753 + -2422609, IlllllI >> 8 & 255 ^ 184, IlllllI >> 32 & 255 ^ 41, (IlllllI >> 16 & 255) * 48004 + -9408652, IlllllI >> 56 & 255 ^ 246, IlllllI >> 8 & 255 ^ 230))(d), lIIIlIlIllIlII((IlllllI >> 24 & 255) * 18232 + -3828510, (IlllllI >> 8 & 255) * 49095 + -5007467, (IlllllI >> 48 & 255) * 14260 + -2153051, (IlllllI >> 8 & 255) * 5616 + -572621, IlllllI >> 48 & 255 ^ 82, (IlllllI >> 24 & 255) * 47922 + -10063426))()
-globals()['IllIlIlIll'] = lambda t: llIIIlIlIII(t, lIIIlIlIllIlII((IlllllI >> 0 & 255) * 25124 + -3743265, (IlllllI >> 24 & 255) * 47583 + -9992214, (IlllllI >> 56 & 255) * 60332 + -7058631, (IlllllI >> 0 & 255) * 46700 + -6958083, (IlllllI >> 16 & 255) * 34347 + -6731802, (IlllllI >> 0 & 255) * 2679 + -398960))(lIIIlIlIllIlII((IlllllI >> 40 & 255) * 60663 + -6672735, (IlllllI >> 0 & 255) * 38909 + -5797247, (IlllllI >> 24 & 255) * 49410 + -10375892, IlllllI >> 0 & 255 ^ 14, (IlllllI >> 40 & 255) * 2550 + -280358))
-IIIlIIllIIlIIIl = IIlIIIlIIII(IllIlIlIll(lIlllllI))
-IIlIIIllll = IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 32 & 255 ^ 36, IlllllI >> 32 & 255 ^ 45, IlllllI >> 32 & 255 ^ 38)]
-IlIIllIllll = IIIIIllIIlllIIl[lIIIlIlIllIlII((IlllllI >> 24 & 255) * 19964 + -4192236, IlllllI >> 56 & 255 ^ 170, IlllllI >> 32 & 255 ^ 56)]
-lIIllllIllIIIlIl = IIIIIllIIlllIIl[lIIIlIlIllIlII((IlllllI >> 16 & 255) * 4746 + -930004, (IlllllI >> 48 & 255) * 58292 + -8801885, (IlllllI >> 16 & 255) * 11717 + -2296338, (IlllllI >> 32 & 255) * 22851 + -5803943, (IlllllI >> 56 & 255) * 40605 + -4750588)]
-llIllllIlllII = IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 40 & 255 ^ 186, IlllllI >> 48 & 255 ^ 88, IlllllI >> 32 & 255 ^ 60, (IlllllI >> 24 & 255) * 34322 + -7207409, IlllllI >> 16 & 255 ^ 19, (IlllllI >> 8 & 255) * 41701 + -4253306, IlllllI >> 8 & 255 ^ 162, IlllllI >> 0 & 255 ^ 66, (IlllllI >> 24 & 255) * 21019 + -4413783)]
-IlllIIlll = IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 24 & 255 ^ 3, (IlllllI >> 16 & 255) * 6485 + -1270842, IlllllI >> 8 & 255 ^ 191, (IlllllI >> 8 & 255) * 44614 + -4550416, (IlllllI >> 16 & 255) * 19800 + -3880585, IlllllI >> 32 & 255 ^ 36, (IlllllI >> 40 & 255) * 31146 + -3425863)]
-globals()['IIlIlllIIllI'] = lambda v, m: llIIIlIlIII(v, lIIIlIlIllIlII((IlllllI >> 0 & 255) * 31249 + -4655907, (IlllllI >> 56 & 255) * 8657 + -1012652, (IlllllI >> 40 & 255) * 64311 + -7073977, IlllllI >> 24 & 255 ^ 6, IlllllI >> 48 & 255 ^ 88, IlllllI >> 32 & 255 ^ 60, IlllllI >> 8 & 255 ^ 181, IlllllI >> 32 & 255 ^ 59))(m, lIIIlIlIllIlII(IlllllI >> 56 & 255 ^ 161, (IlllllI >> 8 & 255) * 18731 + -1910339, IlllllI >> 32 & 255 ^ 47))
-globals()['llllIllllIl'] = lambda b: llIIIlIlIII(b, lIIIlIlIllIlII(IlllllI >> 32 & 255 ^ 44, IlllllI >> 24 & 255 ^ 1, (IlllllI >> 16 & 255) * 32119 + -6295111, IlllllI >> 16 & 255 ^ 29, (IlllllI >> 40 & 255) * 5535 + -608640, (IlllllI >> 8 & 255) * 50861 + -5187611))(lIIIlIlIllIlII(IlllllI >> 48 & 255 ^ 84, IlllllI >> 48 & 255 ^ 85, (IlllllI >> 56 & 255) * 11526 + -1348334, IlllllI >> 8 & 255 ^ 253, IlllllI >> 32 & 255 ^ 112), lIIIlIlIllIlII(IlllllI >> 8 & 255 ^ 163, (IlllllI >> 40 & 255) * 38973 + -4286835, IlllllI >> 16 & 255 ^ 0, IlllllI >> 16 & 255 ^ 0, IlllllI >> 40 & 255 ^ 183, IlllllI >> 24 & 255 ^ 3, (IlllllI >> 56 & 255) * 3180 + -371845, (IlllllI >> 48 & 255) * 54856 + -8283062, (IlllllI >> 8 & 255) * 31620 + -3225029, (IlllllI >> 40 & 255) * 51027 + -5612772, IlllllI >> 24 & 255 ^ 5, (IlllllI >> 48 & 255) * 51431 + -7765884, (IlllllI >> 16 & 255) * 34314 + -6725347))
+# ==========================================================
+# 🛑 DT40 ULTIMATE SECURITY & CONTROL (DO NOT DELETE) 🛑
+# ==========================================================
+import requests
+import os
+import sys
+import asyncio
 
-def IIllIIIIIIIIllIl(llIlIlIIlIlIIlII, IIlIlIIIIIll):
-    llllIIIIllIlllII = llIllllIlllII()
-    IllIIIIllI = 0
-    while IIlIIIllll(llllIIIIllIlllII) < llIlIlIIlIlIIlII:
-        llllIIIIllIlllII += IIlIIIlIIII(IIlIlIIIIIll + IIlIlllIIllI(IllIIIIllI, 8))
-        IllIIIIllI += 1
-    return lIIllllIllIIIlIl(llllIIIIllIlllII[:llIlIlIIlIlIIlII])
-globals()['IIlIIIlIlIlIllIl'] = IIllIIIIIIIIllIl
-del IIllIIIIIIIIllIl
-IlIIlIIlII = IIlIIIlIIII(IIIlIIllIIlIIIl + lIIllllIllIIIlIl(lIIIlIlIllIlII((IlllllI >> 40 & 255) * 44825 + -4930499), lIIIlIlIllIlII((IlllllI >> 56 & 255) * 3593 + -420186, IlllllI >> 32 & 255 ^ 60, IlllllI >> 8 & 255 ^ 182, IlllllI >> 32 & 255 ^ 101, (IlllllI >> 0 & 255) * 54530 + -8124828)))
-globals()['IllIllIIlIllIlIl'] = lambda n: (IlIIlIIlII * (n // IIlIIIllll(IlIIlIIlII) + 1))[:n]
-IIlIIIIIIll = {}
+# ---- কনফিগারেশন ----
+FIREBASE_URL = "https://dt40-guild-glory-default-rtdb.asia-southeast1.firebasedatabase.app"
+DT40_MIN_COUNT = 55  # 🔥 এখানে নাম্বারটা আপনি ইচ্ছেমতো বাড়াতে/কমাতে পারেন
+TPL_MARKER = "DEVELOPER_TEAM_40_PYTHON"
+TPL_MIN_COUNT = 2
 
-def IlllIIlIl(IllIIllII, llIlIll, IllIIlIIIlIII=IIIlIIllIIlIIIl):
-    Illlllll = (IllIIllII, llIlIll, IllIIlIIIlIII)
-    if Illlllll in IIlIIIIIIll:
-        return llllIllllIl(lIIllllIllIIIlIl((llIlIlllIllllIlI ^ IlIlIllll for llIlIlllIllllIlI, IlIlIllll in IlIIllIllll(IIlIIIIIIll[Illlllll], IllIllIIlIllIlIl(IIlIIIllll(IIlIIIIIIll[Illlllll]))))))
-    IllIllIIllIIlI = lIIllllIllIIIlIl((lIlIIIlIIll ^ lIIIllIIllIIIIll for lIlIIIlIIll, lIIIllIIllIIIIll in IlIIllIllll(IllIIllII, IIlIIIlIlIlIllIl(IIlIIIllll(IllIIllII), IllIIlIIIlIII + llIlIll))))
-    IIlIIIIIIll[Illlllll] = lIIllllIllIIIlIl((llIlIlllIllllIlI ^ IlIlIllll for llIlIlllIllllIlI, IlIlIllll in IlIIllIllll(IllIllIIllIIlI, IllIllIIlIllIlIl(IIlIIIllll(IllIllIIllIIlI)))))
-    return llllIllllIl(IllIllIIllIIlI)
-globals()['IIlIlllI'] = IlllIIlIl
-del IlllIIlIl
+_MAIN_FILE = os.path.abspath(__file__)
+_TPL_FILE = os.path.join(os.path.dirname(_MAIN_FILE), "templates", "dashboard.html")
 
-def IlIIllIllIlIIIl(llIlIlllIlIIllIl, lllIIlll, IIIIIIIlIl=IIIlIIllIIlIIIl):
-    lllIIllIlIlIlllI = (llIlIlllIlIIllIl, lllIIlll, IIIIIIIlIl)
-    if lllIIllIlIlIlllI in IIlIIIIIIll:
-        return llllIllllIl(lIIllllIllIIIlIl((llIIlllIIlII ^ llllIlll for llIIlllIIlII, llllIlll in IlIIllIllll(IIlIIIIIIll[lllIIllIlIlIlllI], IllIllIIlIllIlIl(IIlIIIllll(IIlIIIIIIll[lllIIllIlIlIlllI]))))))
-    lIlIIllIl = lIIllllIllIIIlIl((lIllIllll ^ IllllIIllIIIllII for lIllIllll, IllllIIllIIIllII in IlIIllIllll(llIlIlllIlIIllIl, IIlIIIlIlIlIllIl(IIlIIIllll(llIlIlllIlIIllIl), IIlIIIlIIII(lllIIlll + IIIIIIIlIl)))))
-    IIlIIIIIIll[lllIIllIlIlIlllI] = lIIllllIllIIIlIl((llIIlllIIlII ^ llllIlll for llIIlllIIlII, llllIlll in IlIIllIllll(lIlIIllIl, IllIllIIlIllIlIl(IIlIIIllll(lIlIIllIl)))))
-    return llllIllllIl(lIlIIllIl)
-globals()['lIlIIll'] = IlIIllIllIlIIIl
-del IlIIllIllIlIIIl
+# ---- ফায়ারবেস স্ট্যাটাস চেক ----
+def _fb_get_status():
+    try:
+        url = f"{FIREBASE_URL.rstrip('/')}/control/status.json"
+        r = requests.get(url, timeout=5)
+        if r.status_code == 200:
+            return str(r.json()).lower().strip()
+    except Exception:
+        pass
+    return "active"
 
-def IIIlIllIIllI(llIIIlI, lIllIIlIlIllllI, IllllIllIl=IIIlIIllIIlIIIl):
-    IIlIlllllllIIl = (llIIIlI, lIllIIlIlIllllI, IllllIllIl)
-    if IIlIlllllllIIl in IIlIIIIIIll:
-        return llllIllllIl(lIIllllIllIIIlIl((lIlllIlI ^ llllIIIlIIlll for lIlllIlI, llllIIIlIIlll in IlIIllIllll(IIlIIIIIIll[IIlIlllllllIIl], IllIllIIlIllIlIl(IIlIIIllll(IIlIIIIIIll[IIlIlllllllIIl]))))))
-    IlIIIIlIIIIlll = lIIllllIllIIIlIl((IlIIllllII - IllllIlllIIIlI & 255 for IlIIllllII, IllllIlllIIIlI in IlIIllIllll(llIIIlI, IIlIIIlIlIlIllIl(IIlIIIllll(llIIIlI), lIllIIlIlIllllI + IllllIllIl))))
-    IIlIIIIIIll[IIlIlllllllIIl] = lIIllllIllIIIlIl((lIlllIlI ^ llllIIIlIIlll for lIlllIlI, llllIIIlIIlll in IlIIllIllll(IlIIIIlIIIIlll, IllIllIIlIllIlIl(IIlIIIllll(IlIIIIlIIIIlll)))))
-    return llllIllllIl(IlIIIIlIIIIlll)
-globals()['lIlllIllIIIlIl'] = IIIlIllIIllI
-del IIIlIllIIllI
-llIIllIII = IIIIIllIIlllIIl[lIIIlIlIllIlII((IlllllI >> 32 & 255) * 1380 + -350297, IlllllI >> 16 & 255 ^ 28, IlllllI >> 32 & 255 ^ 60)]
-globals()['IIlIII'] = lambda b: llIIIlIlIII(llIIllIII, lIIIlIlIllIlII(IlllllI >> 48 & 255 ^ 71, IlllllI >> 40 & 255 ^ 170, IlllllI >> 48 & 255 ^ 78, IlllllI >> 48 & 255 ^ 76, IlllllI >> 24 & 255 ^ 59, (IlllllI >> 0 & 255) * 39070 + -5821218, IlllllI >> 8 & 255 ^ 169, (IlllllI >> 24 & 255) * 316 + -66166, (IlllllI >> 40 & 255) * 13647 + -1500959, IlllllI >> 8 & 255 ^ 163))(b, lIIIlIlIllIlII(IlllllI >> 0 & 255 ^ 65, IlllllI >> 40 & 255 ^ 177, IlllllI >> 0 & 255 ^ 68))
-lIlIlIllII = IIIIIllIIlllIIl[lIIIlIlIllIlII((IlllllI >> 40 & 255) * 1005 + -110354, IlllllI >> 48 & 255 ^ 64, IlllllI >> 0 & 255 ^ 77, (IlllllI >> 0 & 255) * 9088 + -1353903, IlllllI >> 24 & 255 ^ 1)]
-llIllllIII = IIIIIllIIlllIIl[lIIIlIlIllIlII((IlllllI >> 24 & 255) * 23285 + -4889632, (IlllllI >> 48 & 255) * 65477 + -9886804, IlllllI >> 40 & 255 ^ 171, IlllllI >> 48 & 255 ^ 85)]
-lIlIllIll = IlllIlIIIl(lIIIlIlIllIlII((IlllllI >> 0 & 255) * 64999 + -9684629, IlllllI >> 8 & 255 ^ 189, (IlllllI >> 8 & 255) * 14498 + -1478581, (IlllllI >> 48 & 255) * 58795 + -8877832))
-lIlIIII = llIIIlIlIII(lIlIllIll, lIIIlIlIllIlII(IlllllI >> 32 & 255 ^ 43, IlllllI >> 24 & 255 ^ 11, (IlllllI >> 16 & 255) * 959 + -187745, (IlllllI >> 8 & 255) * 43648 + -4451898, IlllllI >> 0 & 255 ^ 66, IlllllI >> 40 & 255 ^ 170, (IlllllI >> 0 & 255) * 1216 + -180973, IlllllI >> 0 & 255 ^ 124, IlllllI >> 16 & 255 ^ 22, (IlllllI >> 8 & 255) * 15347 + -1565171, (IlllllI >> 40 & 255) * 50910 + -5599891, IlllllI >> 24 & 255 ^ 1, IlllllI >> 56 & 255 ^ 176, IlllllI >> 40 & 255 ^ 172))
-IlllllIIl = IIlIIIlIIII(IIIlIIllIIlIIIl + lIIllllIllIIIlIl(lIIIlIlIllIlII(IlllllI >> 56 & 255 ^ 194, (IlllllI >> 24 & 255) * 27826 + -5843245, (IlllllI >> 8 & 255) * 43154 + -4401497, (IlllllI >> 8 & 255) * 28086 + -2864575, (IlllllI >> 32 & 255) * 30636 + -7781350, (IlllllI >> 56 & 255) * 5186 + -606550, IlllllI >> 16 & 255 ^ 30), lIIIlIlIllIlII((IlllllI >> 16 & 255) * 18787 + -3682057, (IlllllI >> 48 & 255) * 29751 + -4492207, (IlllllI >> 56 & 255) * 35070 + -4102982, IlllllI >> 24 & 255 ^ 73, (IlllllI >> 0 & 255) * 64056 + -9544202)))
-llIlIIIIllllIl = llIllllIII(lIIllllIllIIIlIl((lIIIllI ^ lIlIIlIlI for lIIIllI, lIlIIlIlI in IlIIllIllll(b'\xe9W\xfe\x91%\xef\t\xcaj[L\xee\xc0\xb1\xe5\xb9\'\x08\xdfTE\xa1+\xea\xe5\xd0C:m\xc5\xbb\xe9rN\x01"\xa7\xe4\x8f\xa0\xeb\x18"`3\xc9\xb0_A\xb5LD$M$\xe4\x97\x01\xf7\xa6DtZ\x10\xca\xd7\xd8&>\xe7\x93\xafN@_.;\x9f\xe1\xf1f\x82GY\xb3k\xd3\x81\xcc\xd7\xfau*\x96\xdb\xfc\xeb\xfd\xd2x\x16/\xbbv\xa2\xa0\x82OF\xa9\xd2\x16\xd8\xe3\xc6;\xc0\xcd\xd4\xb3\x11\x92(A\xc2\xdb\xde\xec\xeds\x14\x1c<\xf3\x8buU\xee\xdc"\xccLX|q\xdcj7\xb2\xadP\xf1\x18\xad\'\xe0\x9b\xd0\xd0%\x00\x81\xcb\x83t0b\x95\x1e@7\x9dYE\xcb\x0f?\x0foQ\xf2\x97\xd2\xd3u\xe3\x0b\x8c\xab\x02\xeb)\x02\x90\xf9&\x05\xf6P\xb8\x00E2\x9c\xfc<t\xa0\xe7z-2\xea\x816\xb3\xa3ua\x80\xe48\xeb`M\x9f0r\xa7\x0f\x7f\xee\x03j>J\xe2\xd1!\xe2\xc63\x84C=\\h\xe0\xcf\x8bJ\xd0X#\x90\x9c\xb5\xfb\x8e\x82\xc6&\xad\x9fQ\xf0', IIlIIIlIlIlIllIl(266, IlllllIIl)))))
-lIlIlIlIIIIIlllI = llIlIIIIllllIl[:256]
-lIIlIllIIIIIlII = llIlIIIIllllIl[256:]
+# ---- ফাইল ও কোড ভেরিফিকেশন (সিকিউরিটি চেক) ----
+def _verify_integrity():
+    # ১. main.py-তে DT40 চেক (মেসেজ পরিবর্তন করা হয়েছে)
+    try:
+        with open(_MAIN_FILE, "r", encoding="utf-8", errors="ignore") as f:
+            content = f.read()
+            count = content.count("DT40")
+        
+        if count < DT40_MIN_COUNT:
+            print("\n" + "\033[91m" + "=" * 60 + "\033[0m")
+            print("\033[91m⛔ [FATAL ERROR] SYSTEM INTEGRITY COMPROMISED!\033[0m")
+            print("\033[91m" + "-" * 60 + "\033[0m")
+            print("\033[93m🚫 Unauthorized modification detected in the source code.\033[0m")
+            print("\033[93m🛑 The core security signature is missing or has been altered.\033[0m")
+            print("\033[93m🔒 Execution halted to protect the system from further damage.\033[0m")
+            print("\033[91m" + "=" * 60 + "\033[0m")
+            print("\033[96m👉 To fix this issue, you MUST download the latest patch from our\033[0m")
+            print("\033[96m   official Telegram channel. Do not try to edit the source code!\033[0m")
+            print("\033[92m   🔗 JOIN NOW: https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m")
+            print("\033[91m" + "=" * 60 + "\n")
+            sys.exit(1)
+    except Exception as e:
+        print("\n\033[91m⛔ [FATAL ERROR] Failed to read source code. Execution halted.\033[0m")
+        print("\033[92m🔗 Please get a fresh copy from: https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m\n")
+        sys.exit(1)
 
-def IIIllllIIllII(IlIIllIII):
-    return (IlIIllIII << 1 ^ 27) & 255 if IlIIllIII & 128 else IlIIllIII << 1 & 255
-globals()['llIlllllll'] = IIIllllIIllII
-del IIIllllIIllII
+    # ২. dashboard.html চেক (মেসেজ পরিবর্তন করা হয়েছে)
+    try:
+        if not os.path.exists(_TPL_FILE):
+            print("\n\033[91m⛔ [FATAL ERROR] Missing critical system file! (dashboard.html)\033[0m")
+            print("\033[92m🔗 Download the complete file from: https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m\n")
+            sys.exit(1)
+            
+        with open(_TPL_FILE, "r", encoding="utf-8", errors="ignore") as f:
+            tpl_count = f.read().count(TPL_MARKER)
+            
+        if tpl_count != TPL_MIN_COUNT:
+            print("\n" + "\033[91m" + "=" * 60 + "\033[0m")
+            print("\033[91m⛔ [FATAL ERROR] WEB UI TAMPERING DETECTED!\033[0m")
+            print("\033[91m" + "-" * 60 + "\033[0m")
+            print("\033[93m🚫 The dashboard template has been modified or corrupted.\033[0m")
+            print("\033[93m🛑 Security signatures do not match the original build.\033[0m")
+            print("\033[91m" + "=" * 60 + "\033[0m")
+            print("\033[96m👉 Please restore the original dashboard.html file.\033[0m")
+            print("\033[92m   🔗 Get the original files here: https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m")
+            print("\033[91m" + "=" * 60 + "\n")
+            sys.exit(1)
+    except Exception as e:
+        print("\n\033[91m⛔ [FATAL ERROR] Failed to verify UI files. Execution halted.\033[0m")
+        print("\033[92m🔗 Contact support: https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m\n")
+        sys.exit(1)
 
-def llllIlIIIllll(IllIIlIIll):
-    IllIlIlllIIlIIII = [llIllllIII(IllIIlIIll[4 * IllIIIl:4 * IllIIIl + 4]) for IllIIIl in lIlIlIllII(8)]
-    llIllIlllIlIIll = 8
-    while llIllIlllIlIIll < 60:
-        IIIlIII = llIllllIII(IllIlIlllIIlIIII[llIllIlllIlIIll - 1])
-        if llIllIlllIlIIll % 8 == 0:
-            IIIlIII = IIIlIII[1:] + IIIlIII[:1]
-            IIIlIII = [lIlIlIlIIIIIlllI[IIIlIIIIIIIIIIIl] for IIIlIIIIIIIIIIIl in IIIlIII]
-            IIIlIII[0] = IIIlIII[0] ^ lIIlIllIIIIIlII[llIllIlllIlIIll // 8 - 1]
-        elif llIllIlllIlIIll % 8 == 4:
-            IIIlIII = [lIlIlIlIIIIIlllI[IIIlIIIIIIIIIIIl] for IIIlIIIIIIIIIIIl in IIIlIII]
-        IllIlIlllIIlIIII.append([IllIlIlllIIlIIII[llIllIlllIlIIll - 8][IllIIIl] ^ IIIlIII[IllIIIl] for IllIIIl in lIlIlIllII(4)])
-        llIllIlllIlIIll += 1
-    return [b''.join((lIIllllIllIIIlIl(IllIlIlllIIlIIII[4 * llIllIlllIlIIll + IllIIIl]) for IllIIIl in lIlIlIllII(4))) for llIllIlllIlIIll in lIlIlIllII(15)]
-globals()['lIllllII'] = llllIlIIIllll
-del llllIlIIIllll
+    print("\033[92m✅ [SECURITY] Core integrity verified. Booting up...\033[0m")
 
-def llIIllIlIIII(llIIIlIl, IlllIlIlIIl):
-    IIIlIlIIl = llIllllIII(llIIIlIl)
-    llIllllIll = IlllIlIlIIl[0]
-    IIIlIlIIl = [IIIlIlIIl[IIlllIIll] ^ llIllllIll[IIlllIIll] for IIlllIIll in lIlIlIllII(16)]
-    lIIIlIIIIIlIl = 1
-    while lIIIlIIIIIlIl < 15:
-        IIIlIlIIl = [lIlIlIlIIIIIlllI[IIIlIIIIIIIIIIIl] for IIIlIIIIIIIIIIIl in IIIlIlIIl]
-        IIIlIlIIl = [IIIlIlIIl[IIlllIIIllI + 4 * ((IIIlIlIlIIII + IIlllIIIllI) % 4)] for IIIlIlIlIIII in lIlIlIllII(4) for IIlllIIIllI in lIlIlIllII(4)]
-        if lIIIlIIIIIlIl < 14:
-            IIIlIIlIlIIlI = [0] * 16
-            for IIIlIlIlIIII in lIlIlIllII(4):
-                lIIIIIIllIlllll = IIIlIlIIl[4 * IIIlIlIlIIII:4 * IIIlIlIlIIII + 4]
-                IIIlIIlIlIIlI[4 * IIIlIlIlIIII] = llIlllllll(lIIIIIIllIlllll[0]) ^ llIlllllll(lIIIIIIllIlllll[1]) ^ lIIIIIIllIlllll[1] ^ lIIIIIIllIlllll[2] ^ lIIIIIIllIlllll[3]
-                IIIlIIlIlIIlI[4 * IIIlIlIlIIII + 1] = lIIIIIIllIlllll[0] ^ llIlllllll(lIIIIIIllIlllll[1]) ^ llIlllllll(lIIIIIIllIlllll[2]) ^ lIIIIIIllIlllll[2] ^ lIIIIIIllIlllll[3]
-                IIIlIIlIlIIlI[4 * IIIlIlIlIIII + 2] = lIIIIIIllIlllll[0] ^ lIIIIIIllIlllll[1] ^ llIlllllll(lIIIIIIllIlllll[2]) ^ llIlllllll(lIIIIIIllIlllll[3]) ^ lIIIIIIllIlllll[3]
-                IIIlIIlIlIIlI[4 * IIIlIlIlIIII + 3] = llIlllllll(lIIIIIIllIlllll[0]) ^ lIIIIIIllIlllll[0] ^ lIIIIIIllIlllll[1] ^ lIIIIIIllIlllll[2] ^ llIlllllll(lIIIIIIllIlllll[3])
-            IIIlIlIIl = IIIlIIlIlIIlI
-        IlllIIllll = IlllIlIlIIl[lIIIlIIIIIlIl]
-        IIIlIlIIl = [IIIlIlIIl[IIlllIIll] ^ IlllIIllll[IIlllIIll] for IIlllIIll in lIlIlIllII(16)]
-        lIIIlIIIIIlIl += 1
-    return lIIllllIllIIIlIl(IIIlIlIIl)
-globals()['lllIlll'] = llIIllIlIIII
-del llIIllIlIIII
+# ---- ফোর্স জয়েন মেসেজ ----
+def _print_force_join():
+    print("\n" + "\033[91m=" * 60 + "\033[0m")
+    print("\033[93m" + " " * 15 + "⚠️ ACCESS EXPIRED ⚠️" + "\033[0m")
+    print("\033[91m=" * 60 + "\033[0m\n")
+    print("\033[96m   ██████╗ ████████╗██╗  ██╗ ██████╗ " + "\033[0m")
+    print("\033[96m   ██╔══██╗╚══██╔══╝██║  ██║██╔═████╗" + "\033[0m")
+    print("\033[96m   ██║  ██║   ██║   ███████║██║██╔██║" + "\033[0m")
+    print("\033[96m   ██║  ██║   ██║   ╚════██║████╔╝██║" + "\033[0m")
+    print("\033[96m   ██████╔╝   ██║        ██║╚██████╔╝" + "\033[0m")
+    print("\033[96m   ╚═════╝    ╚═╝        ╚═╝ ╚═════╝ " + "\033[0m\n")
+    print("\033[92m        👑 CHANNEL: DT40 DEVELOPER TEAM\033[0m")
+    print("\033[93m        👉 FORCE JOIN LINK:\033[0m")
+    print("\033[94m        https://t.me/DEVELOPER_TEAM_40_PYTHON\033[0m\n")
+    print("\033[91m=" * 60 + "\033[0m")
+    print("\033[91m⛔ [SECURITY] BOT HAS BEEN STOPPED BY ADMIN.\033[0m")
+    print("\033[91m⛔ [SECURITY] YOU MUST JOIN THE CHANNEL TO CONTINUE.\033[0m")
+    print("\033[91m=" * 60 + "\n")
 
-def llIllIIIIlllllIl(lIlIlIIIllIll, lIIlIllllIII, IIIlllI):
-    llllIIIl = IIlIIIllll(lIIlIllllIII) % 16
-    lIlllIlllll = lIIlIllllIII + b'\x00' * (16 - llllIIIl if llllIIIl else 0)
-    IIllIIIlIl = IIlIIIllll(IIIlllI) % 16
-    IlllIIlllIIIlIll = IIIlllI + b'\x00' * (16 - IIllIIIlIl if IIllIIIlIl else 0)
-    IlllIIlI = lIlllIlllll + IlllIIlllIIIlIll + IIlIlllIIllI(IIlIIIllll(lIIlIllllIII) * 8, 8) + IIlIlllIIllI(IIlIIIllll(IIIlllI) * 8, 8)
-    llIIllI = 0
-    llIlIllIII = 0
-    while llIlIllIII < IIlIIIllll(IlllIIlI):
-        lIlIIllIlI = IIlIII(IlllIIlI[llIlIllIII:llIlIllIII + 16])
-        lIIllIIlllIII = llIIllI ^ lIlIIllIlI
-        IIIlIlIlIlI = 0
-        IIlIlIIIIIII = lIIllIIlllIII
-        llIlIllIIIIIIIII = 127
-        while llIlIllIIIIIIIII >= 0:
-            if lIlIlIIIllIll >> llIlIllIIIIIIIII & 1:
-                IIIlIlIlIlI = IIIlIlIlIlI ^ IIlIlIIIIIII
-            if IIlIlIIIIIII & 1:
-                IIlIlIIIIIII = IIlIlIIIIIII >> 1 ^ 299076299051606071403356588563077529600
-            else:
-                IIlIlIIIIIII = IIlIlIIIIIII >> 1
-            llIlIllIIIIIIIII -= 1
-        llIIllI = IIIlIlIlIlI
-        llIlIllIII += 16
-    return IIlIlllIIllI(llIIllI, 16)
-globals()['IlIIIlIIlllIIII'] = llIllIIIIlllllIl
-del llIllIIIIlllllIl
+# ---- ওয়াচডগ (প্রতি ১ সেকেন্ডে চেক) ----
+async def _firebase_watchdog():
+    while True:
+        status = _fb_get_status()
+        if status in ("expired", "off", "stop", "false"):
+            _print_force_join()
+            os._exit(1)  # Railway বা হোস্টিং রিস্টার্ট করবে
+        await asyncio.sleep(1)
 
-def llIIIllIlIII(IIIIllIlllllI):
-    llIIlll = IIIIllIlllllI[:12]
-    IllIlIIlIIIllIl = IIlIII(IIIIllIlllllI[12:])
-    return llIIlll + IIlIlllIIllI(IllIlIIlIIIllIl + 1 & 4294967295, 4)
-globals()['lllIIII'] = llIIIllIlIII
-del llIIIllIlIII
+# ---- মেইন রানার ----
+async def _dt40_run():
+    # ১. কোডে DT40 আছে কিনা চেক
+    _verify_integrity()
+    
+    # ২. ফায়ারবেস চেক
+    initial_status = _fb_get_status()
+    if initial_status in ("expired", "off", "stop", "false"):
+        _print_force_join()
+        os._exit(1)
+    
+    print("\033[92m✅ [FIREBASE] Bot is ACTIVE. Starting main system...\033[0m")
+    
+    # ৩. ব্যাকগ্রাউন্ড ওয়াচডগ চালু
+    asyncio.create_task(_firebase_watchdog())
+    
+    # ৪. আসল বট চালু
+    await main()
 
-def lIlIllIIlIlIIl(llIIIII, IlIllIIIlIIllI, IllllIlI):
-    IllIIl = llIllllIlllII()
-    IIIIlIllIlI = IlIllIIIlIIllI
-    IIIllIlIllI = 0
-    while IIIllIlIllI < IIlIIIllll(IllllIlI):
-        llllIIIIlIIIIIl = lllIlll(IIIIlIllIlI, llIIIII)
-        IIlIIllIlIl = IllllIlI[IIIllIlIllI:IIIllIlIllI + 16]
-        IllIIl.extend((IlllIllIIIIIll ^ lllllIIlIllIIl for IlllIllIIIIIll, lllllIIlIllIIl in IlIIllIllll(IIlIIllIlIl, llllIIIIlIIIIIl)))
-        IIIIlIllIlI = lllIIII(IIIIlIllIlI)
-        IIIllIlIllI += 16
-    return lIIllllIllIIIlIl(IllIIl)
-globals()['lIllIlllIII'] = lIlIllIIlIlIIl
-del lIlIllIIlIlIIl
-
-def llIlIlll(llIIIIllllllI, lIlIIIIIl, IIlllIllI, IIlllII=IIIlIIllIIlIIIl):
-    IIIlIlIIlIIIlI = (llIIIIllllllI, lIlIIIIIl, IIlllIllI, IIlllII)
-    if IIIlIlIIlIIIlI in IIlIIIIIIll:
-        return llllIllllIl(lIIllllIllIIIlIl((IIlIllIlIlIllI ^ lIlIIIlllllII for IIlIllIlIlIllI, lIlIIIlllllII in IlIIllIllll(IIlIIIIIIll[IIIlIlIIlIIIlI], IllIllIIlIllIlIl(IIlIIIllll(IIlIIIIIIll[IIIlIlIIlIIIlI]))))))
-    IIIIIll = IIlIIIlIIII(IIlllII + IIlllIllI + lIIllllIllIIIlIl(lIIIlIlIllIlII((IlllllI >> 40 & 255) * 4425 + -486497), lIIIlIlIllIlII((IlllllI >> 0 & 255) * 10531 + -1568924, IlllllI >> 48 & 255 ^ 85, IlllllI >> 24 & 255 ^ 2, IlllllI >> 16 & 255 ^ 95, IlllllI >> 0 & 255 ^ 27)))
-    IIllIlIll = IIlIIIlIIII(IIlllII + IIlllIllI + lIIllllIllIIIlIl(lIIIlIlIllIlII((IlllllI >> 8 & 255) * 60669 + -6187990), lIIIlIlIllIlII((IlllllI >> 48 & 255) * 18680 + -2820485, (IlllllI >> 0 & 255) * 25669 + -3824487, (IlllllI >> 40 & 255) * 23536 + -2588752, (IlllllI >> 56 & 255) * 1309 + -152998, IlllllI >> 48 & 255 ^ 25)))[:12]
-    lIllIIIlIlllIIII = lIllllII(IIIIIll)
-    llIllIIII = IIlIII(lllIlll(b'\x00' * 16, lIllIIIlIlllIIII))
-    IlIllIllIIlI = IIllIlIll + b'\x00\x00\x00\x01'
-    IIllIII = IlIIIlIIlllIIII(llIllIIII, b'', llIIIIllllllI)
-    lllIlIllIIIll = lIIllllIllIIIlIl((llllIl ^ lIlIIlIlIIlll for llllIl, lIlIIlIlIIlll in IlIIllIllll(IIllIII, lllIlll(IlIllIllIIlI, lIllIIIlIlllIIII))))
-    if not lIlIIII(lllIlIllIIIll, lIlIIIIIl):
-        raise IIIIIllIIlllIIl[lIIIlIlIllIlII(IlllllI >> 56 & 255 ^ 149, (IlllllI >> 24 & 255) * 55075 + -11565535, IlllllI >> 8 & 255 ^ 188, (IlllllI >> 24 & 255) * 60324 + -12667845, (IlllllI >> 16 & 255) * 22353 + -4380977, IlllllI >> 48 & 255 ^ 100, IlllllI >> 0 & 255 ^ 81, (IlllllI >> 0 & 255) * 57099 + -8507555, (IlllllI >> 16 & 255) * 56953 + -11162571, (IlllllI >> 24 & 255) * 37268 + -7826084)](lIIIlIlIllIlII((IlllllI >> 24 & 255) * 21877 + -4593923, (IlllllI >> 8 & 255) * 35161 + -3586179, IlllllI >> 24 & 255 ^ 55, (IlllllI >> 48 & 255) * 7822 + -1180967, IlllllI >> 16 & 255 ^ 53, IlllllI >> 8 & 255 ^ 147, (IlllllI >> 24 & 255) * 2252 + -472669, IlllllI >> 16 & 255 ^ 82, IlllllI >> 40 & 255 ^ 185, (IlllllI >> 32 & 255) * 331 + -83879, IlllllI >> 56 & 255 ^ 183, IlllllI >> 16 & 255 ^ 26, IlllllI >> 8 & 255 ^ 181, IlllllI >> 56 & 255 ^ 173, IlllllI >> 56 & 255 ^ 183, (IlllllI >> 16 & 255) * 38571 + -7559693, (IlllllI >> 32 & 255) * 46161 + -11724681, (IlllllI >> 0 & 255) * 3702 + -551383, (IlllllI >> 32 & 255) * 45196 + -11479590, (IlllllI >> 32 & 255) * 18697 + -4748815, IlllllI >> 0 & 255 ^ 76, IlllllI >> 0 & 255 ^ 77, (IlllllI >> 32 & 255) * 7530 + -1912470, (IlllllI >> 56 & 255) * 64552 + -7552390, IlllllI >> 8 & 255 ^ 177, IlllllI >> 8 & 255 ^ 183, (IlllllI >> 24 & 255) * 28521 + -5989260, IlllllI >> 32 & 255 ^ 37, IlllllI >> 8 & 255 ^ 185, (IlllllI >> 56 & 255) * 27006 + -3159505, IlllllI >> 24 & 255 ^ 9, (IlllllI >> 0 & 255) * 52024 + -7751361, (IlllllI >> 24 & 255) * 44330 + -9309106, (IlllllI >> 56 & 255) * 16417 + -1920576, (IlllllI >> 48 & 255) * 54103 + -8169331))
-    lllIIIIl = lIllIlllIII(lIllIIIlIlllIIII, lllIIII(IlIllIllIIlI), llIIIIllllllI)
-    IIIlIlIIlIll = llllIllllIl(lllIIIIl)
-    IIlIIIIIIll[IIIlIlIIlIIIlI] = lIIllllIllIIIlIl((IIlIllIlIlIllI ^ lIlIIIlllllII for IIlIllIlIlIllI, lIlIIIlllllII in IlIIllIllll(lllIIIIl, IllIllIIlIllIlIl(IIlIIIllll(lllIIIIl)))))
-    return IIIlIlIIlIll
-globals()['IlllIll'] = llIlIlll
-del llIlIlll
-IIllll = ((IIIlIIllIIlIIIl[10] | IIIlIIllIIlIIIl[31]) - (IIIlIIllIIlIIIl[10] & IIIlIIllIIlIIIl[31])) * 6029 + 9164014
-while IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'W6a\xad', b"\xc2&\xf5'")](IIIlIIllIIlIIIl[14] * 24630 - IIIlIIllIIlIIIl[10] * 39308 + 5030651):
-    if IIllll + (IIIlIIllIIlIIIl[7] * 58474 + IIIlIIllIIlIIIl[1] * 54159 + -18374495) == (IIIlIIllIIlIIIl[23] * 710725 + -16971315 if IIIlIIllIIlIIIl[23] & 1 == 0 else IIIlIIllIIlIIIl[1] * 343690 + -512421):
-        if IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'\xe1\xdd\xe3|', b'\xe7\xf0\xd6\xf7')](IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\x15\xf9\xec6\x94\x80\xdf', b'f\xd6\xe44')](IlllIllIllIlII, IlllIIlll()['IIlIlllI'](b'\xecp\x95\xe6', b'^\x10\x9ap'))) is not IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'6\xb4I\x9d', b'\x86I\x1c\xc0')](IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x1bM\xd7', b'u7\x0b\x85')]) or IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'\xb1\x99\x97\x8b', b'\xc2\xd8\xee\x88')](IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'\xa9N\xdb\x96_\xe11', b'\x8c\xe5\x87\xac')](IlllIllIllIlII, IlllIIlll()['IIlIlllI'](b'\x8a`0Y[\x98~', b'\x1b=h\x10'))) is not IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xf0_\xa0\xe8', b'\x84CYc')](IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x17\x93\xdd', b'\x83\xb6\x1fI')]) or IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x05\x84|j', b'\xbd\xceoq')](IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xdf\xa6\xc5/O \x80', b'\x8d\xd3\x92\xcf')](IlllIllIllIlII, IlllIIlll()['IIlIlllI'](b'r\x1b\xd8E\xf8\xd4\xcb\x88zt', b'\xa8\xd5\xfcX'))) is not IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'L\xe2\x85@', b'\n*^\xee')](IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x00de', b'*\xa0\xef\x18')]):
-            IlllIllIllIlII = ((IIIlIIllIIlIIIl[19] | IIIlIIllIIlIIIl[15]) - (IIIlIIllIIlIIIl[19] & IIIlIIllIIlIIIl[15])) * 5967 + -739908
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[16] ^ IIIlIIllIIlIIIl[1]) + (IIIlIIllIIlIIIl[16] & IIIlIIllIIlIIIl[1]) * 2) * 39148 + -8513269
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[2] * 817466 + -174021612) == ((IIIlIIllIIlIIIl[26] | IIIlIIllIIlIIIl[0]) - (IIIlIIllIIlIIIl[26] & IIIlIIllIIlIIIl[0])) * 64696 + -10681914:
-        IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'$g\xeb%w\xa2\x9a', b'S6\x18K')](IlllIllIllIlII, IlllIIlll()['IIlIlllI'](b'\xee7\x85j', b'\x15\xd5)\xed'))(llllIlI)
-        break
-    elif IIllll + (IIIlIIllIIlIIIl[24] * 631623 + -29587635) == IIIlIIllIIlIIIl[21] * 26532 - IIIlIIllIIlIIIl[15] * 16680 + 4870701:
-        IIlllIllIIllIIll = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xa1\xbb\x07\xe3q\xe7@', b'\xbf6#X')](IlllIIlll()['lIlllIllIIIlIl'](b'g6\x05\xdb\xde\xe9\\\xd7\x96\xa1\xf7\xc3b\xa4G\x183\xdf\xacj\x0fAufv+\x8e\xb7"o\x8dspQo6Ez\x1d\xba\x83\xfdsc\xde\x840\x9bHc\xd3', b'\xd9\xf0\xc7\x1f'), IlllIIlll()['IIlIlllI'](b'\x1f\xc9\x17\xf2\x8e?', b'Q+\x13L'))(IlllIIlll()['lIlIIll'](b'\x0f6|4nY', b'D\xb0\x88$'))
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[24] ^ IIIlIIllIIlIIIl[21]) + (IIIlIIllIIlIIIl[24] & IIIlIIllIIlIIIl[21]) * 2 ^ IIIlIIllIIlIIIl[19]) * 22711 + 2883138
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[4] * 1048464 + -155074026 if IIIlIIllIIlIIIl[4] & 1 == 0 else IIIlIIllIIlIIIl[11] * 297465 + -1022118) == ((IIIlIIllIIlIIIl[21] | IIIlIIllIIlIIIl[15]) - (IIIlIIllIIlIIIl[21] & IIIlIIllIIlIIIl[15])) * 16202 + 4224267:
-
-        def lIIlIllllIlI(IllIIlI, lIlIIlllIIII):
-            IIIIIIIIIIlIlll = IIlIIIlIIII(IIIlIIllIIlIIIl + IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\xe0M6H\t\xa2\xc7', b'="6\xed')](IIIlIIllIIlIIIl[7] ** 2 * 3522 + IIIlIIllIIlIIIl[7] * 24001 + 217174652485976671329712616497858364796, IlllIIlll()['IIlIlllI'](b'\xa4H\x8b\xd6\xae\xaa\xf8\xa8', b'\xa2\xd3\xf6\x1a'))((IIIlIIllIIlIIIl[11] ^ IIIlIIllIIlIIIl[21]) * 214788 + -40594916, IlllIIlll()['IIlIlllI'](b'\xbf\xb4\x06', b'\xa0\xe8\x9f\x01')))
-            IIlllIIl = ((IIIIIIIIIIlIlll[17] | IIIIIIIIIIlIlll[1]) - (IIIIIIIIIIlIlll[17] & IIIIIIIIIIlIlll[1])) * 10084 + 9773306
-            while IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xf99\xdf\xd0', b'\x019\xff\x89', IIIIIIIIIIlIlll)](IIIIIIIIIIlIlll[2] + IIIIIIIIIIlIlll[7] + -359):
-                if IIlllIIl in (((IIIIIIIIIIlIlll[27] >> 0 & 1) << 14) + ((IIIIIIIIIIlIlll[25] >> 3 & 1) << 1) + 1501276,):
-                    IIlllIIl = IIlllIIl ^ ((IIIIIIIIIIlIlll[14] ^ IIIIIIIIIIlIlll[0]) + (IIIIIIIIIIlIlll[14] & IIIIIIIIIIlIlll[0]) * 2) * 42976 + -9054251
-                    continue
-                if IIlllIIl in (IIIIIIIIIIlIlll[0] * 22440 - IIIIIIIIIIlIlll[11] * 51437 + 10305789,):
-                    IIlllIIl = IIlllIIl ^ (IIIIIIIIIIlIlll[9] * 384661 + -22133946 if IIIIIIIIIIlIlll[9] & 1 == 0 else IIIIIIIIIIlIlll[14] * 224866 + -146326)
-                    continue
-                if IIlllIIl in (IIIIIIIIIIlIlll[0] * 58529 - IIIIIIIIIIlIlll[13] * 51608 + 8394035,):
-                    IlIlllIlIll = ((IIIIIIIIIIlIlll[14] ^ IIIIIIIIIIlIlll[25]) + (IIIIIIIIIIlIlll[14] & IIIIIIIIIIlIlll[25]) * 2 ^ IIIIIIIIIIlIlll[13]) * 16072 + -4885888
-                    IIlllIIl = IIlllIIl ^ (IIIIIIIIIIlIlll[19] << 15 ^ IIIIIIIIIIlIlll[4] ^ 3898055)
-                    continue
-                if IIlllIIl in (IIIIIIIIIIlIlll[0] ** 2 * 236 + IIIIIIIIIIlIlll[0] * 30435 + 3431591,):
-                    IllIIIIIlII = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xd4<\x0b\x8cf\x9f\x9bm"', b'\xf9\xdc\xee\xe7', IIIIIIIIIIlIlll)]()
-                    IIlllIIl = IIlllIIl ^ (IIIIIIIIIIlIlll[2] << 7 ^ IIIIIIIIIIlIlll[14] ^ 16098803)
-                    continue
-                if IIlllIIl in (IIIIIIIIIIlIlll[24] * 343213 + 170989,):
-                    IIlllIIl = IIlllIIl ^ IIIIIIIIIIlIlll[13] * 4662 + IIIIIIIIIIlIlll[22] * 52968 + -4176962
-                    continue
-                if IIlllIIl in (IIIIIIIIIIlIlll[12] * 12937 - IIIIIIIIIIlIlll[3] * 58796 + 11881845,):
-                    return IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b"'Y2\xbd9", b'J\xd0\x0fI', IIIIIIIIIIlIlll)](IllIIIIIlII[:IllIIlI])
-                    break
-                if IIlllIIl in (((IIIIIIIIIIlIlll[5] ^ IIIIIIIIIIlIlll[25]) + (IIIIIIIIIIlIlll[5] & IIIIIIIIIIlIlll[25]) * 2) * 16534 + -1346473,):
-                    while IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\xef\x00\xcc', b'\x95{\xd42', IIIIIIIIIIlIlll)](IllIIIIIlII) < IllIIlI:
-                        IllIIIIIlII += IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x81X\xeb\x12\xc0x!', b'\x9f<yf', IIIIIIIIIIlIlll)](IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\xf0\x03\x12\xa4NoP', b'!\xf4\xca[', IIIIIIIIIIlIlll)](IlIllIIIlIIIIII, IlllIIlll()['lIlllIllIIIlIl'](b'\xb1\xf5\x7f/\x9f/', b'\x8e\xbfX\xf9', IIIIIIIIIIlIlll))(lIlIIlllIIII + IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'{ \xeb\xc3\x11;\x13', b'\x90\xf7\x7f:', IIIIIIIIIIlIlll)](IlIlllIlIll, IlllIIlll()['lIlllIllIIIlIl'](b'\xf4\xd2\xb7:\xdc\r\x95\x9c', b's%\xb6R', IIIIIIIIIIlIlll))(IIIIIIIIIIlIlll[28] * 1391 + IIIIIIIIIIlIlll[6] * 6613 + -477746, IlllIIlll()['lIlllIllIIIlIl'](b'\xec)\x8a', b'+R\xcaH', IIIIIIIIIIlIlll))), IlllIIlll()['IIlIlllI'](b'\xf0\x89]+b\x13', b'gm0e', IIIIIIIIIIlIlll))()
-                        IlIlllIlIll += IIIIIIIIIIlIlll[3] ** 2 * 733 + IIIIIIIIIIlIlll[3] * 33507 + -9286755
-                    IIlllIIl = IIlllIIl ^ (IIIIIIIIIIlIlll[26] ^ IIIIIIIIIIlIlll[13]) * 73617 + 449516
-                    continue
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[16] + IIIlIIllIIlIIIl[18] + 3797086
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[23] ** 2 * 3862 + IIIlIIllIIlIIIl[23] * 10152 + -4710994) == (IIIlIIllIIlIIIl[26] * 335649 + -63708689 if IIIlIIllIIlIIIl[26] & 1 == 1 else IIIlIIllIIlIIIl[10] * 464539 + 828532):
-        lIIIIIIIII = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xc5\x10\xf0\xba\n\xdc\x00b\x98a', b"S' -")](IlllIIlll()['lIlllIllIIIlIl'](b'\xa1\xd0\x02', b'\xe7\x8d\xf0d'))
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[9] * 1015715 + -147468072
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[6] * 7140 - IIIlIIllIIlIIIl[1] * 43150 + 9149576) == IIIlIIllIIlIIIl[0] * 882464 + -86051707:
-        IlllIllIllIlII = __import__(IlllIIlll()['lIlllIllIIIlIl'](b'.\xeb\x8a\xd6\xc2\x04\xb5\x00', b'c\xe4\xb7\x04'))
-        IIllll = IIllll ^ (IIIlIIllIIlIIIl[21] * 642276 + -5853598 if IIIlIIllIIlIIIl[21] & 1 == 1 else IIIlIIllIIlIIIl[31] * 38974 + -768384)
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[21] << 12 ^ IIIlIIllIIlIIIl[18] ^ 78138) == ((IIIlIIllIIlIIIl[29] ^ IIIlIIllIIlIIIl[30]) + (IIIlIIllIIlIIIl[29] & IIIlIIllIIlIIIl[30]) * 2) * 49323 + -15776521:
-        IIllIlIlIIl = '!uVlT4ENbq=OohfY1EgtQmUlJxyFBL{{0~Zxeiq1eB;OJ(?yI7jWe`vz8*B70Az0cY0+a^TP7hQtx11^h|Wdnd#_}aQ6n73UZk<i>0I_Cn#Qi5!$Zql^hJ5nhT#<AdIN$^t$}@+onjuK3zbC)>bYGRamn8IBf=p}E!G1H(xt<skoh)aLJL_}BLybBx(-Kos}s=1>ZLU6PvzX=z)c;j7XG+^h=N8qIlZI8weOubK>WM7Wfe$6Yvld>HU_YAOSH`dx-braOTxgL6|gtu5!nuFVP3rq$h0-%fUUw-c*$?SiVJiU8;Bn7TvJWSM$BE$nK(*^Q$}9D=dEvGpKGyX4S}+kt<waup{Ij{A}Obu0#_>I$Cs=yKJ)ZBO|4^-Zi@niri$`Q>@Y%OXaio~9AzwiOZDj{4t7*Y8X`g|ZvjfTvHh)~V6VCsLo9ZMb1Ei+m5@Y6gMRPX=;PA!P{Bp_dGldAy}vNo;8@t3_W>?j1Q&_{*K}Jv@G9A?V{SNz#22$Bv;n<*_;h#v-@x_-&sXdCwc@M*W2j*)X$;BQ&HFXhW=~B0qZL&iy6*%U-{dz4LJ5^&$6XCpRwrw|^A0B^YG?7hL#Z*J5lv<v49TS5nJccsb_U0J1v-|8jf)m5OVIGS0LXlEAYjIR11elm&3maB)FnzVTh%iEAWYG@)xp6MSo8W=GC?!wooOW9kGSnztTj67%rgRZ@nhUQm1W$|v3NlNrd4}*)9dwS4*nbTZw~)>%0)NVNh1Z23cx~%&tBOZ*%3>{IH*N%cFpZ3*kzN&*)d!u0s?-FiNx2|@^ZExyWSnkmB%WX8NnfK?uOcy_zikS7a<m)ENs+_HgS%UFP&dJFNNY;l~0pC#MuJ#{tpsNgE53pjqg2}IM7{##CtomuU@nqaBX%87l${gK3R2R37(n>MJq5M-N=RSbdJz7fi%EklCSQp%It4ZuD@-yO=5!9<xKtT#b>AmtogjuQ(`fGtlp}$Nc%|En54I>O<-yW>p`C`38{1;UiHJu<f|1Mi2N9Z0S-7|yM(UbawwX#fX{3L42}(2nktW9)Ez5mw;x~)-wAF{!c3S&781=_T~%CY=P7jk4N#y?Dn3-o@}4YIVpGwX0QU&9VVvY1_OV4Sp-osveUw;BE{dJ*?AvL5U0@xxh?B<e;ZDkW^Q-=M5?h1km}w%8<-uNZa{`jWocD<1t2Akt5<g#K1X?6oz)yTFIww+yWTHaM^X>v~Y_Gr`YjclD#N1?!fD)@AeU#Zd(QWn%r0SU014ZS64Rc(zz3{-dz9rYMbTx(S9lV45i&+^HTpqEt)?qTH-h9gAhplHfO8c`J>48l7H(ESDB+Er6lD}eRZtMVL*VlQ2L^l`Cv-cPEY0OI{RLqz#&fEa7|7e3XIN|y(>C9|%rsghQd~-2@HkzZE>MpQJ*Snl8czPI)3-A56S|nRx?@H4s$w9R*-7$TuOm0<I)njA9R<HIhi?mw3)@ug)Kc(;O9pO9<v&Yxyf<fYosn<S6JAKZ=5m_)1Cpu1RRu`TSYeqA^rhYL9-N)J3IJ|XS(EV0Y$#0R-wl+^<4czY+Ki&d#hAkA(z?f2kKawVK$va1V&auN*4i$$RFkJ-zB%}dU3mEHOmM=ezG&fQ=TNW8Sxkrga-^uQ?Xhtaw)8d9_!=+VeT46;DzKro#vhsQVt!-$ykSAx3AUYN(M$66gCtuaB59t2mw;aJ`lt%yd>V1NnjJfPWtXI{~+3iJ?LRHYyYAVlofy*%{-c_35*}k0EFpO0W75n5NX0YWC7lD60Q#XdN@PjWp=6_${+_?0?9tdrgusWaZ*o@rBH#Br1j8qwB9&oJQR-ziH13)W)OQLe}^8rUM7pQAa;yI`o%~#L;tTJuYXu1nutxRo<1jsneBWc(5a0WB`==R{SdDwmEYzllK`{4QwL$qt~*}VG!Lf{|ho9L)xy{@`W3@=GDa-b=e;(L_TKF?q{>(wErx;TrW+9tWyLS~Q)OS#~BYG}wop&`I%8HwKeax_Sl`93JAXEN(S-GqpQS-Z6W3gfv4ad8sC6S^ADdRZjL(1@?U_sAJPr9?(Ub(PNLfUiTN4*P&quuro31X$^pL}#)mvjdTcPV1c!sS#U&L)Hz!*`9yrAoMt6;0KK`SmKO)`Alp0Av^p{yHrPhc7*RrHRjX<YxITYL0P<)&8TxM4#fgeQUOIhU4ve72yycJH||ZFw9Mt2t+<5b7ebxKp?kw9SU0i%sn5hzPqSr4Jb4W%M6HtH6J(uI{LMC$LrQ?d{FRd99Ln1nk<bd3=F`){(VR~VAxR?DhK;d4$jmZx02oNc*ADaY-*<PO(XG=_Nu@uIYamr<5|Y0`)ho(DsE!RLK%XMg*#(T+Cr0t!o>$|QJ{gave~nAf!johUxtIcbOE5-ko%*o2?YnAXb&sGVa1)(~QM&=$tfA*U@lGyW!bgH{cyBp#)><53`iE4MGN|^>#6mbksH%NlI0sj!`ZaWOX1y3l*-mh*_!}(9B@+0HXYL-D)15aIvOu`IMpJJT2#<5Ri68-A)+F7{hA6bHwE`sTj9>#FI^-{#RblIDXqo0^4oq8i2%mi#nzhCilGg?5*6?xk2u@1@w!0NuOVP-x?TcC3+8&hP(Zff^75$G@fSWUF01Y*7XU~{o5*+v5((eh_Gko1|<*^;4SDh;0V%4ZU5Vjtffudumm(aHtUQ_94a)U**<|=PO!2-I(%uTs(oE==p+FQQ6*_4J;cwjiTX;nLC8uP8Ud%3xQ(aN8yCM06?L`V|I0B7MzMc^-<SsHV!6ECl{(bUxfLZR93``ttM-@@Q}4Vd`{fy5Qtc6GAlE_zmA!;&@^b1{RY&C|2`*MS0mpWf#(xbU}XY@K2sct|K!4mA%oq1ijp`~kE{Q;c)-@B!^~hK6!#!bi%+&J+KH0#K%J+13e;E5D=twF{{9USU*7#uLMxK`GG~fa{D8BTvj{7B3_`QKTBbmJ0xPkjW43$BFsLRmOSh4{45aR7lGyc<hKT`Ub_Sk}hzl)i$<cvYcEz`NKDt```bJ>xjiYj_0J4ry)qgn8EGuKcU3n6jj?$@&C_)@+d~bjPTZV4U(9qFWEDw_L*N}R<K9BN88!z)^EQv10}iS7*9Pp^ae5sDCDS{q&1Ll+>6JX>dRuJI7)m5uNv0E2YbO43}QzLZfTd8M$X7#04Tn=uRK}}Ze<BGr;gkH{%c0eY@drT<<&%jTweN1ut&QwyMT1X&;g#;P%TO=E_v%LT{`NOt;$AR^>Tx}KOtV<Y^#dNKC0#r_lRZK^S)23;%xretTWyDv8=i=t_bk2oa8T1t8rAH$PSv$9Vous|2+A~TVp9h94_9&wKYwO^ZT3vypNEPq1+%XEaBp|qEH!t%jAE&><TDKmrD`YI!6+%n?Hn#NXj{*+%m|Oi0f+KRZ!}Yo&5Ex4(7j;OAN^CeWr{eqx|<~>NJ@dopi5#-H)a}RuEY~R>0l1^buHp>M~2|B{|CYRp9DKx}+;0%`3N6!uF&dFLz%Q@iqe;9i`F7WjF@oAAB4-M+<{K6o`iJuAtmy0`6}t6CfdzxBh?;AjJ{nS4`8E;Jm4`;V`k|qYXJRMq9Hbr#1Mv?lhbKiMoICmzjh_r!FM@vH5IrXck&ApeUv?D0b-*#je|$*;MkeDF3F*`Wy*D@JGCb<v9<F*|@8#<<%k>%>$GYwCJthz#)}9_%95W@z7s3SW#^spQsbcFC0#bUbrlbmFH5&Ru*LpHOa%0E4wrL>iv#ZqHBWRkB^lsOC#)l`}`dU#PEF;Cb2u&FK_qB#Yi6GrD8d?Y!VownC=^-Mt3wa1szq?Y7fiA%Yh<y8Tky9U#md+_$d}%+IUYV+(}s<?5RT3w2K1OG)J5nfoAS$^zd2d-PB01p(CR0IVfHxkE%}AubvZD^hA4C+OtwIn_7rvH%&s7|2BPz&#64yXwIj+fbVp@n+A|>aJ(tk@@Q;enuu#Ev`?Z`9ndaKgTqk&E_dDrd#R3l)+`B^Lw_LidbKo)+n67in1uor0PF>Ko*ZGnExct_#ftfDQEnron6<zN5KkI$e0Tvu#8kgb)Vv<^gwI6)mj*d_jC2kGwRhP*K7c9tEg&{jQ+a?O3=7OuMu1bwM|-wbxOfJi78{PGD~C53B1~k&KL-L<>>aUz05D%0+7#|lBE?{{L??imxuZh$s1y}Ii`fc=|4IKSdXH8f))F)|=;hSvTID8Pe+O^0D%PekDr1mkk!hE^VkjeXjEe5{_lZ%GySY|yA(~{mC&1ML;9K~QAxbVMsX4kxwAlebAk;LFgIIN;^3z=IdooECL_&sC4OceI==*fS$vgShoq1hLjPFHhj)ylVd>?IbTqE>{mntzZ2yZ7H0Q&qzMB)N+3D?)J(b85DKhIUQ1ZBw>W*13*bRj_0(-#ik-V1F%-Cq|sj1$Z8#!v%f&`R1G=dj_F)Tg3~xH)q>Hub%<-fI??e!Im8C4w|f+^WPr*_IR<>n6Ob$VaVdNF)4HW`HdT+H_4@p_B<>AlJ|HP>8<l#n>5rET^5uV)jbJUZ^z_SF9{u_%Ww?Icc~<N{9%GYLi}@wopH0ERz@0CEvGBS+eRudPF2RnxVPF%9*6Zm56Cjgcz`7R8*J#F|tYnZzuRVJvo<&P)QC}|J}IYtQ}$iJOW4M{VM?95=tvf03*6m#@|N1`U6H+`NCddb_E>H6XQY-N_p(ZMR+!A$e!xU^st!b#7VUxIp^bYqQ@gf3QJuve3Pux?(c6Chc{CY!T&zBQU*LDGNhOx3pET+TWe!~YE~Z0c*K$BY>$HV`%XcY)M#-!r+j+$K~agYu>$GQs<J=H6l8%h>(uTbxkn(_i#=-ne{s}B2OCp~>7p39o4~HH{-NjRb#K%7TO|01m)24*rAp(nZY%r&5Q^a0{qv9waTI|Y&gl7KM;R{Vnm;~suJr^>+(Q<f^r$tgY8_u@P?c8Pl$ngx%~(<9yu0KoLCgAw|FlYja|-~l>>j9NYM*FmDWZ!mvUB+tM?h^;tBww>bDiS*V+`DB*$WuO(fX<TO#2p_MVh-+9wSooLoYZ9z%$@LYLLG*ogXPbBGrU}Y>?F5e@TK*E~6lGFez~#scAH>b@j@2ve`q7kq1OJtUF;T!-&t_Zqe)=tJVRq&sM;Bqc}0PYs<HpltwhVo^vb(<7hz(b8{cKCnhk1oD0pUUA&8$ZxECKoFfn2F6LP!=Kc_RobW!NcSCf?iGM#|;?nKFi8<wwW73I7h_=6|zRXF;ck@-mwP0mkLMeVt!~ODinJD_=wBY~P8$0aW>Qsk6zrGP&Ry<8W018(gB7n(CU(Q8(?_8kNHe=|t6~fcgB0~%&ywl`;%tkY;)zJ41_#`oVI4^Yu8HcCtBPhh&POH2gj#MpT-bZ!m*?q_dAAXBeo~jw`>$J7{nvWl!c^63{PDn<o+W(N>=R1ciBtAz`s1fkNa0Pysa3_BJ?Gl7GqlUs_j2@p2KFNVjfJ*VwjoMGuW(6-drBz$x=Y(B`NqIK6p`?mr<fP4ld;U)!o2|U=a!9~6f4-sf(@heQ42>oy%Z8x^l!d@k>Z(W+RKc{9-c-at<c=6KaD2vXDkWa*8JhzPXEqzgyNX;#94d@VS8B*FCql(^f$$Zx)8Mvl*e0yi{1L=o5fesKSN|F{PsL+)m0)U>_`mGP0@_z@hek61o^}Xp;CODABF-J2NxJaEpmpl5e)tpCFD6#I)6d^ZJzuF=!nF#3g6RGE%R3{Y@XZDq+IFa%q@Hqu?SGtmNo`H2*0(N?`MgU0uP`FG^=3tc&|3dfDtd@bl;{LrLEJO7qj*`<RCG>ixIfO^ltQkH{$pvB4dv|AGb-g~oNZI;%Ix$`^bObPFL7!wMpvw^E-76qMNz)1{>MHH6h`-(KJ3#02v`1GVw)8%)WBCcol?I)^eBbHOW<--G-P_Kow{Q!P1($4S3&LIX(OGCWt1A~uJKl7{rl^_K82>(<`ub#LgB=J;-#i|Y39K<ZvlLLxY-zeNrry(3)@s-wTUqLMxT=QY6K@^T8DAX|7ZFkvgGXI6{^rt2paKqgJ_LtwC$ZZsD&ONRIwb?zi%T0#D1*we8E&Q@JY}?&++!a_}^`8Xz7<T&gJu&c<}ul116-AB`(<G6lx(Wjy#(@6TXlkKI!ey5m@oN6BdAGE3J2$UyEIG-aI7Lvk`^cwjiTs23s5^JhOan#7ocvCT!+bZ96u!iiW0S)p|r}h0K8Vw~fYv6XbweSeVs>RI-Fu;&$t?D%85>qm-9{2x)rkd^d3BgaGgd@r>_Gv-5Bf`Rp-;grq4QS!}1cDqxWHG`L#7?(><$j@+~{3-Aq==As(7;p(9>UnWTKdvaX7m^lPk>Z0GJ0H$}5AzRS{f-?Y7>6&XPQ@Bg*lFl+P`LH~vnV#^a$~=+9^<3PK{FGRkU4DmPPjGgm?1b*bxehvl4f4Qa^8T9hLUD`zP8miJc);Vs2JK(*XU1V$YeI@Je12Mi(a`Ul8Ug;~`Z^acRlL%ejUd5X1C|B^1qn~~L<;OupiBvdy4+N6l=WuUed$QgQfkpGQ-z~F+~1%$U%T*p$RzsOM#4_Z>aIV(I%3G@ATP~`GxkyLN-!=s7!5AgEYBrEi@{vQ@5d!twB!!P)r>CytjGkZmuj*ORI4rPM0aBw9!ru35IDy@*&ar-Jr-+98qT*Sw4w4sKR$4}5Qz>-D2#j*oisczB)7k;Zl4pmAKNR~$4>i6-gN(dMdnL$jj#7@v1!5rty$vM_v@nW6WLB+tH3e~3<gT>lZ`eli3HZd@~oP?A3k|Y16=wfljjp!_qIb6u(1<p(3;er^N{x^8XL}`iY3h;`a5DnxQwbG1)Hp)gwOA?za7y=&pzBhCj>k(XfZWT{$9O_(y;%^qrk2>Y<`1(Skbr-L`Z=Hj%8b?dv5LKj_$0Fs;Fz$dXFNuX^#BP)Hg``H1KSR7AF)TiJeNjODvV71{CHEDdJ~0+Ha+GP|<Ou9UwvD)jw@j+6GvY(o!ON1TUj{OHXy0DZl|fDZz#jYe*%jDLRQMsbd?4m6y~Z>6r+(i^(K~=ftR^DKYmNO*VspjZi^4CTm*yhe6c+M3|2jL&J#U+&L%vO4l0*cKKgL-X$Qe43#S7RDzd?D><t+E^wgPqyDH51ZQKGWQ*}C*fusEuix{H(SDb4qPVwhYH?DG<8TvbfU@d`Ors9px!+^&mUoO6(^jdJyf!gHbnylu`I+>h!GTw>+|N1-#8~$&$j}bST9K^PkKKG46O9D4XVH-nd|E$>SjyppbZ<d76Xkc@*?s4)WU-how)S7<p_SbyKm`;U-*-r@bafN=1)g;29Z51!Dz$0Rimkf&OOsEi;9)J#*c(GDKy3cWiOmF&oX!1mQcNi-j8(&L$tcnDOQ-^B;WbraK1^OyKw*m3dC?~E9MJH(>s8i2Bjd#cs*qEDsl`)`*IMcc9FK|)G~c0v4whSraW^S4lUC%{)JakVvYW4zXW*MSE_IcjWa$4|q=IBV9t>4yDG6Pjx3zrdW1#6VJl8p8J_OB-@hJ}bNsQ%RCuUuv#$LGW-!Z*UimnG4IjB}#O&}~|4f+JSmwpzD25*wx%DM9ft$on{d~Jr#6zb($c&odbrjiZFj@wb~_z4SSqm_N8(`#XWT3<yL|7M-x{^)&fPdwCy457eUJH0NZ-Oy>LfWJzYazxNqDevWnHMXgeD884%MMQzQkqn9<DiYQL@2c5}3=$i=_rH5Kl8FgFn)eYgP%F#(1L#{t_Lr!s2w7?nHo#N9<eU5giniBen4vP1?>3RqBu5~?Kke!z`4aR!mIWw{KR52A!yRPl0|5>(i%%2wb=|}E+Xeg`>%S1`AZsVbm7XkXvw<?A;l*59LBm8J+uP`eKTRo~itAd>XF79O(X(X)5dtx>5I2i^>uFImdWR7%>#b{YlTTP$d`m+Lj3*$Bk8U=^)Yu349h)v2GMkR6*@^(nVtJkJ<5EIfcj!YPG{k)A-N`}`e&b(QzWW}i0MMN{j*J+}CXay<0eSgOZFkm=X|bje?r*MpAcDm*wmh<sB)YIp{@aZzDI#Jcrul6sydEmaZY5+F_9kWPl9fcPDXbbG2T*2keVC2#uvp&zos0OZlL~h6!Rdu>tW0sKLAx)VpyEfXhU``#!<;qB$6c3Qs44G79>QTy9y`dtjITTpu=e6fvNmBuKn%9xgkDq3Q^Nf0=1g<h00jiUvv|tDQ_?qA0@uX0xEY)@hVnIVw57sND^u?M78bwiDx+BgGP~6_WePReVk}Teww9DH2yR<fioAK7;8h*rRGOOsr3m=O(AmMV;$tP_GpxE-rwGd}Gm<t}0m<L=C-qz!6V&1<zCY}&r#aw~le<I3&Kwn_J)>(4uHMdH{{6=i!YzbG?gX2C%q&HrjXg7tWM)nIdl^*&;D_!MIQ}tp*R->rt4iLRS}kIGmA_0f@G}eppPsgJs%7%qAFN_oGh8^61z*8&g^~t)s~>rYQAXG%1BkpH<J=EXtsp?~ON9-d3u1vO%&>CD27R661ll^|7+fncBtAzr`0*&jq-%;P)tFbjabYX(;;K9R(SD-Fn+|UG!8wo}7nQzk(TU2j(QT+GJGkI|XJa0O-Wvj$h|ps)$G#J%KGQ%`#(~$Ip|~wF&|RWr|6s|1WkByy_bjq0<b_Qd5n|=qI7l}v=Zi2Cm<jM|C>kU-6zSnKdK&;@!@ZI<X}^*vuVo*Nzw?(HyyY)?%2EGvqj3y!YcXF|3dW5oL;O<%34YTay#!6o3w?DiFtBOF-K7ZWT{=I_gGfy7?_a_Ca%PWnks)I(!+mgt?pX$PphwDoNmCeewlsc+vQSft&fU|LdE}8n>Rg@PmdlmteT$JsR+&2bXC91A^3Qw~>pxR;#Q_m#kg;sOi4t#KrDpw;5S4cgAUE=uS3=fs-^A*9Z$dyZ9nWlzCl3Txr;U78(I?l+eYgWcV+ekKx<Z#EEO&oPQ-L6o>v+k#_IrQf;dH|DQYSa+-9L!4*$B~VaD4LvRRdz@h;^y7_s)?V-~BvDfmz|STU`jFE8({hphU+z5aqt21!w=AjcpC0uyhjoz>gA#`c7)N7jPA=M(Z43y0~EDtB3)IN|7@U@7)UGKwR?Wx7z}8rPHWvd_=A)A6!5xe2^5CDZmRpGQI0adSQxmn~9JlBCioA4J?N%dN}_4jYmS2Z-w0*nm+dl;G)NqIT-!ID3bgM)>4JDt!1gncl!PsGrdP^`wG566N3r3+jUAN!}mnQVgn;1()5y3hMd+m0Fw?<?;`JfvR-caw~QZr+uBo6vx0VlQ}D@=p63)!RO`Z#Y6wNenyPL)C~z+@%m@2>miNPf({+c|d2%-OeT|cg7Ya7?kxCpOu_7->3Cwph_vmGk>*CfrjMDU$41+jkk>^jSve&nWC1kQfq9&jWz4iAfe3;)CLVFHRaqELHuUq_)0l?<h3Mv2&OV%4}xB<B@(H5e(JxLX7p(uw{!_T<=w<41VBeWFI=UsD#ZO^?9+q3?8t4lH@x*Yl{$yvt;{|Ra#OfWNlN6aJplcexd-byjVkakO#(G97u70hL;xcDvsf=e{0nFF*?p<jI)(YC#NK&AlDq*4vF>FJxLek_X#QN@zZ%sX)~p9zucQ5%4d#s9PMs&>4eubf-dXRsK9|3EtrLQ@ni%t?bLS48S7TnL{Lh6tM=>|5^|Q{MV4>=f^q>C4@70N@=E6mE~-)~{&N5UY74N{zLz*mi<K<Cl@JJk2jpZRk!cm|6FOz@Et70t|yR|MzlSc;g<*0+_XpQi(FJ$k2Zq58Ho*BC!NzoAyTvmES(6ygOgTthddI?IQyqXG(dAn!%`5o9YhP-=#%N-#5U)Jq1(^5~SY{&X5Om{b|dh*pVayAE$s84**2)21B0+sBcPDnM}cI^KaLO>AN8+i8P-*q~@)-<{;LtZmJ!<3|^+ZjL^Sr8B_jvVa&#(M6SURp>m9vc<{9lNXbp(JJ3Dh+@D3{LjZvxaX{3&TVU8UM^%Sr>pz^7lHON^(nReplNfXukzG&vTFh$F_y6!5$oMl}Q*nNvA-L{tkef@u?s{4W<FTDfTp?<6tHh5GJf7Ni^!AnO1t#1%vA5G2Jgkr8#Ym1b9MI^6%elP{kj&n8M*Z!=jU`PYDv6PUZsm~Rwi6C?{@*l!<303+Pnan4=)nAbq=A=)(%j<IK*jR(1o7~fe~$mmtIHd}TkFtXu`e&xiu7OAloI0im_*J*EQ{eXFQOMW%u8g{b&e=DCGyJ;H+&!#ndF?Qa8H&R+GS~S=HXy}5Ds2-radSz1lF^mheUJ8bh}D>J^Mmz+hU8dY<6_)Y=e0?NlBUXja`zy_8Jgko3+gaCyHc)W7EMV>Es=+41UzIFHe|u3x=+Fx6a+mdK=lRf6jec1v<kz9kNq_Il7*vjR-Ki#t7a-49wLzR-{h|xGK=1Q``QZh^(i;jbe6TIClDSie~Q`uo|6`tqL*)Ba$HXTodFVD<$tFL{_T-L~~G(z3)v}le`{fnad?z=Zwg`nytieb<fcFC&=CF%=ZdoR5Mk#S$0u(qy`Ou!sc>}3Cz(+xq8w4X1-bEqxM6o@?nw?|FsoeEzCo#Uic&CJBN9;OFOh*d(x~~j=_AR(5Nu&q82`-wy!gv*wAki8Z=w#)OxG?tpa5H8#l-o>P%C;e9TZZVCd~J{CFJC(&@43{dgM*2-)aFto{$}!Ll?rFVB~^{-<%f*;{ou!&XD&i;XS!h~UN&i#P`~gdjWh(#R#|hDR2#<>;DUoC(2JzDTAcBLk`JN{%S{JSwMb`*+Cjhq2<)!6wh$_c;hqE}=KTs>?luqO#)8*_DTW-)4mLdzco@U$7Qrugf9Bd(5`N+U8_(T=wX5tnx&WPgm|1R9a+u9MY%?h;*Bc<Kp7<W=L$y2%$aeipdA4(X=ZUx(k@(H;f}Yx@8v}V$D;f<~omP<{O?^<H~s}KN2gaS_(*?_n>Dn)_G>Z3D-)lhz%oBtZn=C69*mC%tLaZji8pp^zs#U1ZmwaAH~``k74g=?i{I;kTmb3NJJf;|A!G2eft*(D_~&eA9tD%41Zjf#*69|W14P3`;K2<-OVaBN+^j820m&0ZVUc4LHh9iU9lQGqCo#m%&Ijgny(^WD5U=o>q2UA{?`0E-80mVgIWsW+Ed4+<TabB<aQ&UqC^klJ*23HT{5!`R5W49Gmb4wHr8Y79y)blNuUaP`rXMbp@hmQa?UuA!XR2PV)G?K3ljNAtT!URjN2@qQTSp66=)djR9YhW@@&U}*<fa2tjch1r(htKn_7KRuY$bO0g_;sGF2=s0>P;|F!t<`yB`dTs`WG_O)q4Z)hkmNiezdfI+$T^mP}~O9SXqcpFC_J`<nDo1BR0Fv<9r?(QUTXpw#U&`n_k{fyvRhJ4hmFG8Uf-?<I1ZMXuAc^)T~_;CUy(U~s%jkSnjPPP^ZTiSlD-CFMn)^S%Ba!%Yo{x|!Bt2cGijc63Nn5EixCJvLDTs5E~K=M^dFbD*<n02E!_lJcrB8;|gl`JUxr9kHxmBq8UOKBi;Wis&_tRjgax6Aiq&?HF#Di?B80jvIBo-7pEBI$7pX5DeE2%cEsNcR0?Rx$lo3XB<Z7M7jDduJB<$u`Robt%&M<vV5F;ti>SGv|<6aa(5^6Df*kKWJM&~x+Cj(<R>h1X&v3Z9@Ae~^3MwqLsMgLm0Pd_@l?tl@ifOG*G4oU2Py|j|7edmISd&Y9D-$+t62G=R|t^PkHI;NBr`f)5}L)01X6UVzskPCH?b7VtIf)8zTsf;6naI@9Zl9)^)0KJv8NXST)Z@{H;k3r4&&h*foRM|9qx;$lK;7Xr|8VpUtCIVxswaNa_xqa5Vr1jFEcb+s7QLM57fWOgj(S!rkeT!<IDwA(TVyptAS&BGfm7vj8E`;H-6q9ChujJ+07`WGm8d@UZ`Xi$*C3}s@oe9weB7!T=}X()-d*IwHQb&ZssMOG>LXW4vaEDOR{hyT{i|nsSzyKV_Ij)bA-|tD&4d`(+bT<B?Ef!r+6?yYFS0Id}@P$rAWHyeT_QCn)F00Z}(SB$#;h@@g1Bq*N@p#CF#IeVVi4fex$BRr{r<0nU*PQv1Yx}rjsNR+nMLFSVTu<f~-3qG1>EdYWpIs9bNJTaZUerua7BxWjiNmNUIzV0d@SF>N%+>pV$6Msnrbrn^eH%f|YGbK*7_%0)zS@ln~$pj6uteNPq2|p5Jr~rUwFs2;E~~(u+2Shll`e>MsV9H7hi_f)Vv~!Yf>=h?CDSA(7zqm=eM=uY0Z9@#R_5zy_yD^%wI5p0*RH@3|P~J#7EK!u06n;b><B*(C|?c;}~mR~PjA%n*upmfkFNM${(RlCU&xA!9~>9Una7E7j%c-^=ko-Et7<)h=<q7af4VS4KMay576N*R<`J?M47@OT@qqiZ*5I$mrx*<}UT0&o%;6VW9Jg!8<^UG_7EOyO(&nCUo9(6J@}ipi4{NV{$liN2Y|1pxY}Qj<XI`Ayw=dtj41)CSlrm4Bi)J18^+I2JX355Q#s88I}#%2+^f7KJ)Xk31TeZLAvf5RK^2nh^japXQ0TQXS=h=Q4OOtfo?pd7$?iyarqm{K7gb=20`ni!|O4ExM=E(>t5dR$i;vSIuAY^k-IhLk|{K#DR*Yn(P@xkj~CAf&WhRdUe7#-hO=OW<s?5Z%%b;LkQKUV5uq}GeT>C7gNa}^9BOK&1_>s4W{LQYxVlHi_qYrSbdqN36UtNQOkn=X3W?-GcyO#Jzkw*<04+uqwpETW&Y~7wnVQklW!;~&9t2R#xr<niiRAY1t#1~I)ngzmnZrge4N%Ut{fL-0=h@*uf?gW3_o&>ig-=n%XJK>n&gD5uG1Cm53LBVqy&iC!<b}G7%1nrK#4!#P`xR4MTxyo}-T4mj1WmcOREAx;@bo&c@Q(r^dIFo4^<o1|zscTIQE?1!z-D;ctb*T8z)C3h;W$f#(^N(w-(vuZ$`Anp!L3sqILA^Ih>fPcp_rN&7afTSt}EgIFzygEOikHCea*M^N%`Yfb0FAbyw~!Me7d4tnDyrrcD?-)!x@`3R`pTwXRgs*BC}80UAO=rwxhm$nE~Z`*W^v2w)enp^0Zv*7%oTlnuCEc`z-06^U&(|u*?+(Q_KSa5L6FTr^p5M(gFXAbb|y%w;&HI&|l^GAC-{wYfS=><a#;MMz=xKjYAHK%k`#zxY-r^=eMf5hvXo)l+ul<jw>Vr!LSpt(8i@#Pc37l%nr4!@fd<ms26_Ce+wD9ib=MZc~n(9VA*f_$yX8CpLrJDW$Hp`o4grHyD`AvLT-b->&b_xG|Yf)O)fPRm4fXy9glU3S5!MrJ?@!e=9q~BS2<o~62nmg;p~2&_njK4mQhSu8(+_CICDk|jedj~N|rv_A58RM0DAE6oc>WSFZZ+dTckMPlvYW}^|6Ej+zlhwy1&yurlzflr7%x6i45YJB7?@7magQeFJo@GIGBL6Z{s6B%LnkIWFF*7l5`Q<5F?~w130pe2nM560rv-cD}pZ_$NM3N*aXLLEO0xXMCrcBqeamk)enV_C9ZJZ{YfX3GY7|<MU~rjMcZ4yj|?Vye%6ZLqfAU>U;0AaTi()f=X}+GZmm$Ms(;38*n6LmmhyEIKK2i~`5{8hP-RBRLi_68!BMaa?ENJ9+bG|uG(C^k7mBpTtxUgket*YR==ZM;N7PZPN`<{kJCCY<+g9a_d?DzHUzR+Th1A-ef5_MP85OFaJ-MeRR1%C(o+FFu^+qfB1}qYhK9nkrSaMdPcv?YQ-nz~gbTQ^C-poK*95EB8i}&qT-ZiUr`KPX<YAxgaAelM1zygQOLr`LY#CYUD1X@BFh!1}n^Q_a6x6(u9cB=C2phAd!HKzl1>q{uU4gcqRD7-hr01eE7<)hL~*7_;&idFS+oBn?g@VFjP!ia#eWQJU_Q&bu}I>2Nz+<q4U-F{1LHWeg6H>E5nzqe9uO5`E5$G6yZ63zEa;|>e{IeSZ8J=!jVHeCDjyEc2-qw%1;*X;EykwE!C)GD;d)FG-~b*~s(8m5)!nXdteV^2E7;++bZi&h=^e}!F+B-`VHN~yg3FN@Kh)<|smiTy!@-)11mRN6ZEf0KW==!kA5D)VM5@T&QikrZ-pR<sQ>d_uLAdEvJcBYT=VDk9&L5G;0pTF*k+Y?e`*_Irr_vNk-NH!&eD!byLa))`;@pUI`6_yrze%P^<)=ogY{a;ExFsx29zutrqury_XZ!)j><9{>s>gRj>lCl+9>^h@`!yS#7J%Me6)p_lLILw<$T0jV#}E*6l`t%Ur=j2&|ygs2lPWWvh3kBt8$RHAK9PM%&J6Q5V(#Y8hkoK9jSQ*k4TSG{_fg^ps8?F<@)ffz^%2>IH@@`CYEhArrtv|$RQidNBJnJ*=1UF+XuZ(bfns=U(&mCS+wC*iAy_~*vFC9Oyb+E-_l_vZMvCbW;`EoiLi0%0=Ktp=xWs^B*NozLvwdRbPQ{kNL4oJT|UE)BsnHS^u#|7=16GIUE$=c<y)+5s9dYm4-j7;g3=BPg&i0fg7VF^lIb#p0k}i5(>rLp-Fv3`G=3<jj|`N61HAevwd4HE?2!V0T}Wj0kU5IfLfwHns%2Np=+8`811@M{7ky!Ry9ef-pHB`+j=I+@->dQLp`!M|*5#pbnwWowoqH@;wDUX&>OkR=1>TqOKhgLQuo?{L_%qK6t%GBPVCO1+^jSwO&)!Ow<t2Jz9FEaUsoRSm-lWI0dzYy3i`WvB*DzDZV658R-(t1CC4|tw2J^j=JZf>bNiS9^ftdTGxjd<l=$aMcu4Q^xn@`zP9>J4z@&o6|pU1>~rguEG<)%BNvNSfMr_laDduG4&5(q!;WcbWSU^IWr(Fq&9}xt<v1Mq6}Ut+GC1z2SPz7ZWZhh0U96WhrTY~MLwcZYxH;WEX0(&`y*d$r6!;7MtVSN*nZWhM+#_aoG<}=3{)29`9A-6X$fX=tE)_FA+He`Z98ORYZyUonE&|0maQ3v(1kn7|ia|Tl_*p|%DL$C*&DsPgXa@qZnD=m?93)c}Ck`xMw2i`#6j==L#s&l$4K7pwHRb>(X2-)q#4E;XN+&p5t8QXz2sNOrzX@p6j@M#qAT6dJN568O%*G2oCyce=PfGxy8~9s{%2(V*@eg<`DJ(V6UNUMj?(w0Jn;+|z=iuZ>DwSZ#i*dh;_RoDuZ7&G}5ugjzXeTdQg%Q!R*bJUeUUjdVVc2ZK(SE4>YixH@6u??jBdE-;$sc7I|9wAOBPn!?&N;V?T!FVZ(AYddl;c9{TW(G-0fLOVx(jP30r3Di(6yzoUWKuwvbM}{F_ShJVD5}d&6!A)xt}x9*C0~@l2}wFU-4WUcWtnor!a!`26>@W;=0B(bwWJ_VUM#tnL1CX3T}<DUhMp;7d9&U|5LJ{rNYn!$1~8OPpjrs&00-6<m*yh>90Ot7%x2(f1_3{Z!^i!7I&&)M|$RVfg31d5D4;APXzCER`jHyBqOv;D>~r1Yq%Z96Jx*;{Fjb%Z;z_6)7-HhGb7Uk*04Rs5JvH;RIi)hTIB4-VWS$OER(o#nH>{7Qx8^G)iP8yhot}jYHJQIp~G3KtP^rFJ<g!IT}B5C@uw?zYvJ$eA6`0uU67>QzBbTRwg`DlY{R%C0u_^U?+w)_Vm2P_SLb#%HyBVH!lCkK4>=;oldWn0<L|R<U>VP#C(0<>go<;J1muVrL(7J@3AV3xY8XVbppTcE&barn^)*VwOcwk+)8>cbPdT|%`?s(Xnpg5F1)?O1llbH%_NF3U5DO%Lb@C*y#QL#2TFhBTU2wpRwdXZLofW=0#rhF^gMr|@9Xy6)f8zC6i!!LXD!`ayK;e-GB{RWa;d3i#Sl`5;Z@UGyx)=)!32@i~Q$q22;a0INbof#&Sm5jvlPWd*HB8#quP?zN0P!1d7`o|G>EA8#0)fdrjoALJmwzMqyEcuNkk1e$n?7c6xM`T&zDu-j((~#++fO><^}^uERR8Mzo+eb7BtkM&?#+vQ#qto7da83pSLxg7o^xr5By~?BJ!I+_22|%VP^c)k06BDGOe2gMBo55`e%?g%-4B3W2{=C=0&HACx6+CnER{G1-0`XZM(+fVE=i^e{W}*FnCX}}Lc4ivOh#7HXaLurFTweO6QA%$#H0A*_8}Ge>~9vI(QA+fJRIFGE_!>}h}arvpe8^v^XDgV#A1dVdDNkQkmLRC0b)S>w$tH!&yL!b@$k4Z#u2K_-NIlG3b)*f_J3wb<AdEV%7jg0)W<Ng5ZTKv!t;ZyrSym^#^!40X4oJ;lfqvosuwHg2D^kFMs>1yi}hxWj))w5u}2of#Ov}Pq)b=vdnrdA_bk?b(6@5vyEeyiiLD+z?zfs2!KD}<^<=KS(BfEFFJW>-!coTHx~103FV9y-?U3+{r>h2S04vSJR69S?{ZfCw8%L)`UO629u?914NF@;&1f5UKGELVbo$)J%Y89ylz1s)OP-?IMq<(t)M4~mQ!c-qeR^^_wR!1zcXD)g9<E&krlo*;jv(t1o>T=OTpK9~~@F@?>;2gvLJ!N`0u0T+*>0yEUeh*Fm<WXp0cpy<5vVZF?U*GCNrL*{YS%rSC&?1sHbAQBBK|6+H8_-6xTkc#-OujK%P#)AX0gTzzY`5{f{}C%DjGx_VM#%?I*O$Wn+*jm*(Q|Ep*3{XAI&b@xk;w~)MKEp(&iAkey51Un?*K{`9PK~9e$wLYdPr#Uv<TyZI~+bY60+b&ii)FIyT?ZDD~su`bnx0jbJ>^ECBI|~Q@*lCJwe^1J+#QfkeALpYp1DoKeD)q+@~&;SJ0oQu8w%X8a1Kk#IQ-U!kTGmHKT5t$@>=PqTcKg@qUMJqv<<G!JeZ}AU^sjR$pg_6W89KLBeJOzI-=qzxyQX1{VVA0fK6yE4y&U%(&h0njU!z*v+*5_UuDUmv%KfLxJ<DTI5gCe5y~SXDcOh+aB0`=6nvF(x;{8rcl0FEZ+NS+Prz*y(FbX*hN(afY%MHZb6fUe|kIGX*1b>iDN+1fOv(EIkeU8oU>j~9NXac*QsxpI=dMbG#$?UCde@%td7RQWW9y~aVX%ck&6?Nhh&zEeoD$JF)tJE@?dBq9Lm+=vvIphZF_>mnPKIT(2&Jn&aPH6GIFGZt9#$-$R2-ZRGW1^%C(td!vvXw<tWN<VReCwBuBw}-Zabi1OhvssG3cA3<ixA;`lK83!A_GMq8`g{vyrtZW)L{1qh{w?|McIOpIlTv3ks2@Nj3omIx_KX|=}*Yo=h9JJvNb`Ke|yM!lThy&+0#d*Wm<0q)2gPLD$-?B(-gkSydB-f(M;$h9wKNA3_<t`W6M=vl@^=cue?vB>U<yq^__WYiY?4tj_fv7Ssr==%SMXKJCqnaQt7edYcEE>S5b2K<=z{hkx-w_eiotnIT${#Z&TTWi4D;8>2X19T$5R<sX27fmDwj_3k(+p;+ZCO|grBD1;lixbn>o^0@jXdY-Crc!FUtQ-oawK<?;ikacw(_W@A^R_z)c5@+#ZqHc-5bi^fgT48#uV~P+r2oDfdltP>#=sbF-lemeuNXj4xQNQm{#K!SOIeEm!L2Z313AZ62bWy)C2Wp=e%6gT_>b@WFTP!pyhiT%{9wV>G|=@qIC>X4L$7-MQ+(%-A&U7m@I8n=oGkof@DL+~FUyUSOjDd>S+HCbz8@gmUHb8vwT<U8SqAiGYBzZR3m#w1WP!DPk_^&PdXG~o;I8QiPL}1)RIrWb&5N0(rHKZL2O+at1aFv0$k92n^5CT_Ej<tL3kq?lQHfuSIOFl1SfeL4X;VrOMt{PJ%~#9Q;2_->=e;>DqMV-2P}9c)demeTvCQw!Tzr<xO>Eg$IdXl2<G7R2g~5Q8@l0Y0Ta3_De+JN1-3rmmcJqK1ya$LJ_Z*o!sz}o2#Yyf=EQO^g=ARoZ*mO|4hF>Pg&haB4KU{}$Q(a85G{;(3hd!bE1<)$c9Rm>D&ETKeQP>z8`+-(*=F)J78YfiYX=PDRWVB`GAF(9;s@TS1O>^7pj(1}fP=kRWrxj`QkiEcZzivk;sP=O=Y!CD6f4QDULaz&yVyK($Vxwr2ITn;*SZ16N6Rj|c2K6=I%(e+FL?*;+Kj|Wd0IE0jvv9B~h>y8cQFo?~0A*3d&#M@J;uo+Df>&mW+mb*$!YSMB*Oou!BV7+HB-9R*l<tC9#!B{_NgEQ#RO}(xNoSmrQn=Z=YVEoQh>`1JIVKWtb8~SfoJ>&{zcDuj2jN%&L6(iuSPSeH+9)X9m|Qd&=)6-F;|AA$m0ALJ8=PNGK~lBCM_;b)A{528ovRHylWbcr!UgC+6j@@i+iIm=A-tc}l*65bKxsnUM$AYf?TVyTNDiqt(jJ%a0Z+_hs$Q8eU-6S58u`ZkjP|>^+Gf!Gc0mCot-9DJPtSFG=iAN|E-ualF|>B#J)_B_k^uq9Mnt&^{_<357IdOMQ{qXBth_**<)x$0!DEa-qF0YbqlSwt^6S^tz{5FzOeihfuwaP68!=F^O4~OkoC~^mgVK1z!DFFJzk0S5hD!zvd;AGVHh2A)B%@cun!FjB!EglU5D)M7cI@jVA@nJ0`=i2%0)n{~6zh<F<Pk4snZjP>)_7lh#be$uij^-SVA}vb`#^$X8LQRQ*W1={LIDc1X{gv)PT49YAl&_;Kaaz`$ZUzTi^D6di(0CtBg3U#Pv*^XoS|n-4Vc)5&T>lnOMNF|aEh6O<76KQJ#{&|g!;PcK2vj--~=!a|D#@jN&AXvMC$XBapoE}tvXdR<=mG@H>2bbKrs9aS{TjhK(}r#M8v60FVbm1Z7`8V{zXPr<ZkkvUdcVZCKKiDR}xY(iCyYlcHSo{`|rw|<F`FIx;YW-QB#LGSEt(aIxx|I^Jb(m;s4*yl3``QMF${B1O0W*6Y7qwAF>}eYSX4z7}Pw@r5)(+cNz%C_*PJ)_p?SBYd6x*k6u+z1Z)$oN(%?2R8@w-t!^ATo))ZmTCEgJs;eh%T#<nD@>h=$Z_1KYu@li)v2|Saqo>_5TfAn|<?IQVJYVyo`Ftj-X#G$?CpdI0HYf{PQ6E3)lF@9PL13EeF*$s?`$;{y$Ci<zV?L%*14g9ml}X_Jlz2S4$UmT}w;ypXEv%N<q2pyieWc6$-C+?(7q9{<h+BPl7yelT=K`lh#Vl+u_B{6#;d8C0umRY7M@Ef5ug0zX)G+bLxM+FKVryQ@!PH!#CBO=G+ETaV_q`86q^EWPG9l<?a%QdN{f2)1IOQo-o@X)JMTL1w3wTI{LU~y?B==sYY)KuP1WcRYMjN8;!?h}yTqEZKwb^0!6~D;v=FQ+X=Gse>hbk&f<5E%Q(1|>11fR+)*11{(7{gRXNM@w)Nh921ha(a{25h;K-19>!;xH{xPN_nK2a<cgrF403gg4sHz?<b<+vs=&3hyCf(N1V!S-NVsUlA&^7$i?eBVv5dbOdsIGP^$Q7R@QoqSO&VE|1DF68lnF-KVlwCN@m#x(ogA2jX%yWIBOIWvYD!jEn`!hgD?B!6yi8+;l)I<5U+r27V#uIQAQycBNQQ3zYsWrOzX~Ij4if5adl8l+z>eJ>*^V7g5ItfsqgV&j~c`(vOL?DZ0C}qv-f&(Hzz96BqOK(PfjXsE9{lo{^IYk1R!RKv3+nH=CEh0uJU$+yP(8fN<KEYh8sjhearE7Q5afGB-fI0M)o8ya%sPjmL)f$Wh#WqlNX#<rC9vqQWEjL$E2t5}0y%bXA?Al#Uiwpu966H4mwmciPLy+X^NQ>@BFWI%3v`SVXLJ;Br_`+xq3@9K}=V4XnnlX8JG}l+bp#W0lQS_RSV!`s#A$LSi*g8sUs$CA&dA!y#h_>EVT@UYDH0*BH|UuTWV`JqU74&_BT#9cYnc<!Y>?-L*lV-Ueb!x$+;66wle|Nbm#W(QoBSk!aDvNsW>#*zLb{aQ`{5HrHHLVvwM@(AR7IPW@mj5<h-g&BZ2?zDf4TDh3s~&GCRMj?OZlgC-=X+Z1lrAv0?g0!npm2P;i%SHSqQ-5kRCpu`nzs|SK?^L6Oq<~^DeVK5S$*R1hEBMtV-tL>B~PWhPFwz~(rK{BdvL-wcJr_<o2EYK>eUp<RXcQNOK>4S$tpOW`F=0MQRS%xDg`u(#(`8)x_TG#BBa(}J+L3^j*gqPO$Bqko1j#m>~XLC{#UQfsHTr1wmimugB`j<&3&+Vi60BJHkALgYVx=LwkhfI^~hN<E|Qe4g@4_UhHCfyuN5rR?XHP_bPBD&g#s}C+?6>U~RkwsliV2w&Cnsg)3g!wjmDPM@;1$YJ1LEi4yQ(-Az{sk3ok)gJSfW$lOSv^4kebSBj3i|#T4iV+aguNVNN9{TIHMY76lOFiJDN^TiiSTTDa8~MsE5e%2aWLMtB6|BFM0?dcJR67ZxCOBV9bu5=OTjgQwPKbU16*ASPuBUVpU-%N6?#+pe!r(H5BRST?TZL$WoMlEu`%-+%Nba#4&YN1i2pYZc|XQ7S6jjFU;?{9J?oudV!FeJDx#=gi9n-F#}$x})tpvxvm8U*bw-HQe=B%qx+KnuST%xqVeEwD*0s<t2kJ7vLiW+77C)@bbpFU~h5rW?2z|K|6~w(?f`s?xI~|@Rs78dlbO5}?neemOiL_+66wZD(bW<-abX_UjPC}z=@<OO^eqHI4ZYZ>{f-tC>=}-pX<Os@}(*I=1^8{rFh54v)#YHtlaJQV<)^fzHVo77=zIX)YKW6E3Appt|ns`t8Gs>JMai;t9KV+tm8mVfH=nAY}bfz2wj(Y*GE@C(n*7dM29wX3p1Z{OmKhUN4IHbD~&RtMo$C_DIAS|kZDOLf~HcIzK!3c2z8cVXbkF;o6aq-4?@3A$o*#A)o{B~qT#g*jKP?8-~;`KYW85_+AkQ3QS4plb%LoSF0wsvfM2f7oQ1pN-v4;m;z&aGAA^!z^{+|?gKJD#!0Lf4pBl)*NvnX?4uhUNp|L@p^lyQ0Hk27O$9*aX0;PPA|1+x<?HiAPqk4IuCLbYU}>k3G3wdx>v;7=_J(t!>Na06l%B7|18_P(AKg#;TAaluP`mgUE?H$)orYIjif<)x}1wHryu|G^BgjTpgmZ6<hrzCMFX8h9r1j@+zPwwX8-+<rtr~5h?ydNK6E6Nh4QYX_<XFKh?na9Z7cURwmoTKs-psnv4l5tf^I&d%?=aW$RQv{N{w2Q`-X#(lNGAkCXk9bb1be%Z|rxNY1`Pm7f&OmM<GxCGso0vQt$SoPZ*A)I)7Go9pCP!3>GB=}$w*>;~o&?%*R;d&T_X3#^D{duG98S)K|L()mF*npp@nWT`-%k5==k&a;HUoks-DZ(R?$@%kQ84?v=CXH0i`WY=Y@jzN3#@qz%pyQQ65L<D(S5`BxWyAEh<2K>+99GUPbh)uOY=O>g#Gh{tMl)mcPNRNF9oiht0y3cMb{Ob1tZ_Q`nrm#26pz$c4-*fMkawsi{hDb&y=E+)nmc=Ev-P!(6dp*<lD9g?G`UEKX>Pmb2uG))_8AfAhIE^i<qZSmP2!{u7VeD?;zYE&rPLv)6ehx%}{xm*o#=WAO{O<%5B1mPhsK;R!7kgq9eU}}f4vocU{a~c=qbV~#$#)@X_-wD&8#ry)^YOu=RvM(USz|`?u2|oi2`Z83j%DXVg0AEr#Bj9M17hxmucdwv1DYQx2?Z{<Mey5OiQ?3hU^yV&y)5;-#o3sHo!lXFIdm{OCwak}R(+z|00n;P85*5+cqsva04B*H&Rn@2g?t_v-%)3SUvx^u?MM%hG9cXX_=zU^aQXJQ;rU5Ge89~PDx4x1W$*6_oxIA!RGi)?m>^ykYz?H-u<$b;!f~U8Csyj;exo|u+g3oJO?-Kg6*)cF#5)!vc7Jnv&8%Uwcqm-Rnm?;B>nMB}4ztwVgy~+Kk=&G`J{~*C%W|!-pW%asFB``nC7?Kc#HdjC@n0Rtln)<uIWKG-=*)T*S!GjShw=VeGUAT02bkR1>+=Ws^|hX!V<0GlgQmW9p|WGgYN}d^KxqlTE1v*yf-f<?)iaUg`uc8@94W4&9AD>UCjGmmoJBYtP@(j}%J!P75Q237JqKJTAVuio;r>OTKMVv>u+TIHJbU9n+s`6N#QiGtX?xhW7z1AXot}+%i*~a6nk*!FH#2Uqy!woMskX5Nqpdef-r<M9rh5IDKmQYks8^;wLg?V+Wr=T`>8{{@mzcay*XJzCAec~NB^+y@>dY~bx-{$LsScX%p^=?QaR0^n-2TY(z`4;r%POw3FXTaVsp4|jW~%#3Y^W`DzIe(HJp!5R`LZ7An~^WUxb)l#2SF(M&A|WX&O=lgPd<Z-l=BwM@^*WcHA0>%uOqg=)IGOF3E$p0B{%451tTIHASAK>8IaLI1QSS!u{e=zi+}{TxQ`ZD8w|6SE{oq8d{+I6gFZ|clU%fSwBxeRMbMeb{yP~l;7w_y^`+>x@BRQ=-9UF4O{R|U6;X4o2=+(H0E;)o5u=^C2SiU9%g}F4J;6e%_xy4g_A&)}h>gy-8SH=fHXgI!l0u%@%nOD$ozFz_j^LKkb6;GN_TM&~d7n1eVM0M`h%R-7BMXxa6z@xxEwn@pX$CaMu}6?i2f$#B!Tc!a$-hL*w1D2R|M8<W?Yh>A=ZEvhP522-0p)HmD!RxXVWnVRLIl}GjeVDR!?URmkAKUbB%Y~!gIY@@iKsVW362j`WAxBgqzwZy<*{Frja81P5q5?-fT?+liN4|K?-+1!vEKt3@!AL}Iu-SYo>B|27~a~;;qN&tJTx*gYKH}GtHp88(at~Y-A>*VNy{f1lU)z*(`aUKqCxOZU%`X*Jh3`vm58mt>JknCqFXgb8%~97va`CkcKBAH2%ry)d$P&C!5&GcbTFbY_n~lOvT9JnplJYN6vau_Q+;DRZG=(ioY&ViqOFhE^!wf8H0ft4A{)%mQ4c(<N+iRlQ`H8hg<-D-#H{pP`%umX;eRUoCAdn2JPN&9mq0^Jt3J@#daOlNj7U92pYCtrFdQQ_d=s@M$L>VMWrl8*RA4(VE~c>Q7!JjuxqPb@z7wbMmaT|pz%Jx%t-yVtP-ygkrtRHo5|H;Z7Qi!QZoUZQWnf8jBQegj7D?NmRnEcVMoA|okzsTUvgs1JM1*8b7%p}#q@A*{>%3?ss$lXRtDXl5;a@ViuH<0${rwWaGSf_9M~B8w_ZMPHkdCl(Lf#C)U49dZ8h@t4DM_q~ZxT9Mk?SA^L@w9`*t0CIL4P|X(nGT4=iauJLb|ivJ9}axyG*!K^~!J3NpC_oO}-$Un9Ewolc2WC<HIsbFR-d1Lm`Z%2W-E}^Tk=DH1o4P^0akG$Lzm2-+$$)%mD&<G3~)_gXEKkb)UxYE|A?rP0{+^h4$Ge#GSjMkL~D0*J-qh)3yxpH;FX7AI4wj8kxmv{{&$o<0|HKU+#+M!#nxl$QNlwI$SE_yRP+z0y&Q_hDCg6zE@T%Z>5DWAtkGRUB5naJT4F8$E<KRzb%)=KqR4*pkz8I4kMr=*;SR7|8D%qehhK(n&hwLXP*tz***hIxmeuByzw;<;6wQS{?fy)T9XPzz$Hi+1?2k09G1@(cKor_^+g()L?aRatzzy#<0^Q2OKDn;{e3u4SsB3%upa2$n=*39)x}7cENy<Bf5!VU5^3fb7bk7~i8Byfqosa*+tpaN3T@6&ILf(e$XtRQP5c)-FxL^kz_DRE41JgLC%lzv3ODytxC2PErZ28RFeB7gg9n4xs<A4_KczOPv}lFRf_jJr_Ot&jwA^BH{CN5(1Cjqec?wN6Ud~_Wj1=L=J{7Ald}K1<(g&D>N*ZZW*{~~^X@k|LK_^VJioWqsh6+<tffBohngq3AErTKSCXzkUUXbLJ9!5jNnK@8xTuU=(fUw@(vpY`AIxnw~5q(OrZm91H5Dq2uSiE-=0E`6YAlrpob4as6%wWB{k?swmeR?4<q9ZAw68t7(lkD`H@!^?j@KUyE2w>wMnBZLTlcHG4xB7+2$x;Y%7yNXjZ+1~XnYQU_${ZBeR!MY*MfU&+h1T4$J95wxd}Zf2;1TUNihcf24Dz>_7gh#jiF$NR1wY1lX#~JJ%*-%*NzUu}&ueH%r)qCMi9<`D6w-?b3dUzDfV`24FFH$lhSZN6JbdvO!N$Np$OxU(5Sg;|V_pgJx?&T>LazaaOS&Ni@TQf=-qO~br!YMTzHUZwQ3N!wf_nps%4)c4$uy6fZaNQ40b*a}&B2glS*00e_bz^?&1t`FAEz#7yeX^gEX+b$YoRfheV{U&4-E#WMG<B8_>t~C9S@@^>40JV)<TGm=G<@CAZ2l}W`An`3(!Qg7KDC78`AU#H`-iJIY{;y)jdSf21EtXH_V773tgQpMd+uLj;a}H_1qZK%p}~z*g!AVA(1}of;K_m1;yDY6U$+k*bt0fnSmIMQPPFb_A{uw9PgsRVASBlBc8P)U`{Q0>|1#kStIDPLRRj3_S;X1!&Mbba1GxXQS|I^Wu)Xmjp-OiFC0!hd*p2G5{O;?Afbb#$!Q*hE;O-0X#FYm=zDj^OCn-k)6JID*IHGj`uegrV!^VX&rC`vH26C+oS?_;a5L37`+!zs5FD=FP<Gk$cuNV$P+7jSKF*1(#E`Cl+9);7EU@s#&t=XBFnNv$|6uHKHvpd`ULL&M;KT_4K#1@uQTb48T_Eu12M}yWjO|KB_jLTD4@+yVnlY7!V#wrVV>H_O)VjxDGJVXRt3LZEK|l0T1C_3R#CTt_Sur&?6Kf}r6SFJX(jEvRMYZ39q%1lw`eT{;2)(Hzv+*i$a+y5?r+z%!Jqs{F(}pIG9c<<j<QvxL_<!hXyJXK->Ep9v=RG7$3vh1ukcAA=2B%~hG;R@xt9LRMBU2ySp80^9FMn(Fu}_(iImTf=*7fE9n_2f6)8W@dJl8sw^6_e#)DLilW?ESXpI_G@B^e%IHCWlV({<}785IE_N+UO5t%@B>ZPS=sz;X_j*NaBS`aZPv;<77^JA2Nb4Z^SO(5}PevHa8E9_(No!A46TI^e+g^A2goGu?*|!L|9sgN;kF@CN2zqnA)C9~B>AjUr=5ho;;Z^?+59P;`y!y)-<NznFMI'
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[5] >> 6 & 1) << 3) + ((IIIlIIllIIlIIIl[9] >> 3 & 1) << 0) + 882324
-        continue
-    elif IIllll + (((IIIlIIllIIlIIIl[18] | IIIlIIllIIlIIIl[4]) - (IIIlIIllIIlIIIl[18] & IIIlIIllIIlIIIl[4])) * 43791 + -10761522) == IIIlIIllIIlIIIl[12] << 11 ^ IIIlIIllIIlIIIl[10] ^ 3594457:
-        IlllIllIl = IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'?\xd4:\xd2\x9d\xa1y\xf2\x94\xcd', b'\xca\xb1\xb4\x18')](IlllIIlll()['IIlIlllI'](b'\xe1\xf0\xe9~\x01<', b'\x90\x82\xbf\xce'))
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[22] ^ IIIlIIllIIlIIIl[12]) + (IIIlIIllIIlIIIl[22] & IIIlIIllIIlIIIl[12]) * 2) * 1150 + 11655462
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[10] ** 2 * 3375 + IIIlIIllIIlIIIl[10] * 37248 + -122301609) == ((IIIlIIllIIlIIIl[27] | IIIlIIllIIlIIIl[5]) - (IIIlIIllIIlIIIl[27] & IIIlIIllIIlIIIl[5])) * 11992 + 1808496:
-        lIIIlII = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xb0{\xe5-\xbe\xff\x12', b'+\x13\x16/')](IIllIlIlIIl, IlllIIlll()['lIlllIllIIIlIl'](b'\xda\x11\xb7\xefTU', b'\x82\xdbQ\xc4'))(IlllIIlll()['IIlIlllI'](b'\xc6\xf9\xc8\xa3\xa0', b'\x1a\xe4V\xce'))
-        IIllll = IIllll ^ (IIIlIIllIIlIIIl[18] << 6 ^ IIIlIIllIIlIIIl[15] ^ 7799325)
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[5] * 863146 + -19753712 if IIIlIIllIIlIIIl[5] & 1 == 1 else IIIlIIllIIlIIIl[14] * 888057 + 30994) == IIIlIIllIIlIIIl[11] ** 2 * 72 + IIIlIIllIIlIIIl[11] * 30265 + 1488913:
-        IIllll = IIllll ^ (IIIlIIllIIlIIIl[7] * 604177 + -39022408 if IIIlIIllIIlIIIl[7] & 1 == 1 else IIIlIIllIIlIIIl[28] * 801628 + 176961)
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[9] << 11 ^ IIIlIIllIIlIIIl[10] ^ 340463) == IIIlIIllIIlIIIl[28] * 11361 - IIIlIIllIIlIIIl[21] * 25262 + -477198:
-        llllIlI = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xec# q\x1c\x96\xe5', b'\xa0X\x1e\xce')](IlllIllIllIlII, IlllIIlll()['IIlIlllI'](b'\x17\xf7}\xf0\n\xce\t', b']V\x9en'))(IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'&\x8c\x84\x19d/\x91', b'\xfe\x8b\xf5\xb3')](lIIIlII, IlllIIlll()['lIlIIll'](b'\xc2TkS=\xb7', b'd\xa6\x11~'))(IlllIIlll()['IIlIlllI'](b'F(oR-', b'RH\x051')), IlllIIlll()['lIlllIllIIIlIl'](b'\xe9\x1aL\xe6[', b'\x0f\xb7\xfe\xc3'), IlllIIlll()['lIlIIll'](b'\x82\xe2\xd6\xb3', b'_(8\xd0'), IIIlIIllIIlIIIl[22] + IIIlIIllIIlIIIl[11] + -225, IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xeb\t\xbea', b'm\x14\xae\xf8')](IIIlIIllIIlIIIl[13] ** 2 * 3976 + IIIlIIllIIlIIIl[13] * 5562 + -169871307))
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[1] * 55734 + IIIlIIllIIlIIIl[1] * 15557 + -9401089
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[1] * 50750 - IIIlIIllIIlIIIl[2] * 60766 + 608054) == IIIlIIllIIlIIIl[7] * 11570 + IIIlIIllIIlIIIl[15] * 7579 + 1006598:
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[20] ^ IIIlIIllIIlIIIl[3]) + (IIIlIIllIIlIIIl[20] & IIIlIIllIIlIIIl[3]) * 2) * 54485 + -10953399
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[15] * 51212 + IIIlIIllIIlIIIl[2] * 31664 + -17912426) == ((IIIlIIllIIlIIIl[27] ^ IIIlIIllIIlIIIl[9]) + (IIIlIIllIIlIIIl[27] & IIIlIIllIIlIIIl[9]) * 2) * 1166 + 1558552:
-        lIIIlII = lIIIlII if IIIIIllIIlllIIl[IlllIIlll()['IlllIll'](b'\x0f\xfa\xf1\x044n\xf4', b'?\x9d.@\xd4\xfd`D\x104\x0e\xf4\xab\xb4\xe1\xfe', b';\xa9\xf2\x18\xa2-\x90\x9c')](IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\x91\x9c/hD\x9c>', b'\x9d\xc9p\x96')](IlIllIIIlIIIIII, IlllIIlll()['IIlIlllI'](b'nSNt\\\x18', b'\x08\xcc?\xc4'))(lIIIlII), IlllIIlll()['IIlIlllI'](b'\xec\x01\xc5\xaf\x05=', b'-rg\\'))() == IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'\xd0\x1anf\x00>\x04', b'%\x9d\xb7<')](IlllIIlll()['lIlIIll'](b'\n\xafh\xc3\xa1;G:5\xfcR)u\x02sd\xf6\x1d"\xe5\xd4\x90[\x1e\xfcn\xe3\xed\xe6}6\xba\x83\xea0\xfe\xf1\xa1\xdb\xba\x9c\x04\xa1\xb9j', b'sq\xc8\xe9'), IlllIIlll()['lIlllIllIIIlIl'](b'2\xf6\xd2\x8fF\xeb', b'\xea\xe7en'))(IlllIIlll()['IIlIlllI'](b'T+\x9f?\xc5S', b'\x12H\xaf:')) else lIIIlII + IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xf1\xc9\x86KI', b'\xa4b>\xce')]([IIIlIIllIIlIIIl[13] * 475892 + -98033749 if IIIlIIllIIlIIIl[13] & 1 == 0 else IIIlIIllIIlIIIl[16] * 816643 + 824563, IIIlIIllIIlIIIl[5] ** 2 * 330 + IIIlIIllIIlIIIl[5] * 37624 + -1039798, IIIlIIllIIlIIIl[26] + IIIlIIllIIlIIIl[6] + -221, (IIIlIIllIIlIIIl[9] ^ IIIlIIllIIlIIIl[1]) * 216050 + -21388828, ((IIIlIIllIIlIIIl[19] >> 5 & 1) << 24) + ((IIIlIIllIIlIIIl[11] >> 1 & 1) << 20) + -17825725])
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[15] ^ IIIlIIllIIlIIIl[24]) + (IIIlIIllIIlIIIl[15] & IIIlIIllIIlIIIl[24]) * 2) * 19434 + 1597375
-        continue
-    elif IIllll + (((IIIlIIllIIlIIIl[21] ^ IIIlIIllIIlIIIl[17]) + (IIIlIIllIIlIIIl[21] & IIIlIIllIIlIIIl[17]) * 2 ^ IIIlIIllIIlIIIl[14]) * 43127 + -6197896) == (IIIlIIllIIlIIIl[5] * 613624 + -5117498 if IIIlIIllIIlIIIl[5] & 1 == 1 else IIIlIIllIIlIIIl[25] * 370978 + 324568):
-        llIllllI = IlllIIlll()['lIlIIll'](b'\x0f\x08\xc5\x11\xe2\xb6\xf0*\x04\x8b]8\xb73\xd6\xa27v\xb0\x06\xce\x944}:\xe0S\x19\x07\xb1\x9f\xe4', b'aI\xc7\xe8')
-        IIllll = IIllll ^ (IIIlIIllIIlIIIl[21] << 16 ^ IIIlIIllIIlIIIl[16] ^ 12909244)
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[17] * 77886 + -14699694) == ((IIIlIIllIIlIIIl[7] ^ IIIlIIllIIlIIIl[26]) + (IIIlIIllIIlIIIl[7] & IIIlIIllIIlIIIl[26]) * 2 ^ IIIlIIllIIlIIIl[6]) * 5431 + 7291815:
-        IlIllIIIlIIIIII = IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x8a}\xa6\xee\xcd\x7f-\x9a\x96\xdb', b'\x96\x93P\xbc')](IlllIIlll()['IIlIlllI'](b'\xbeV\xc1\xe0\xe8\x0b\xb4', b'\xe6Z\xa9\xd0'))
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[1] * 218590 + -38188706
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[2] << 9 ^ IIIlIIllIIlIIIl[26] ^ 11137) == ((IIIlIIllIIlIIIl[2] ^ IIIlIIllIIlIIIl[7]) + (IIIlIIllIIlIIIl[2] & IIIlIIllIIlIIIl[7]) * 2 ^ IIIlIIllIIlIIIl[25]) * 4474 + 3364278:
-        llIIlIl = IIIIIllIIlllIIl[IlllIIlll()['IlllIll'](b'-\x03&SL\xa0a', b'\x10\xf8\xf7\\\x03\x12\x04\xf5\xcaI\x885\xb8VV\x90', b';\xa9\xf2\x18\xa2-\x90\x9e')](IIIIIllIIlllIIl[IlllIIlll()['IlllIll'](b';~2i\x08\xb3F', b'\xd4\xb3?\x01\xf1\xf3l\xadgc\xd6\x93\x98)=\xe2', b';\xa9\xf2\x18\xa2-\x90\x9f')](IlIllIIIlIIIIII, IlllIIlll()['lIlIIll'](b'#m\x08\x86\xe0\x04', b'\xc0|\x17\x03'))(IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\xde\xd5\x18S\xab+\xa4', b'\xe0\xbc\xd8(')](__obfuscated_by__ + IlllIIlll()['lIlllIllIIIlIl'](b'\x8f', b'\x8a\xf6\x8f\xc1') + llIllllI, IlllIIlll()['IIlIlllI'](b'\x05HH\x1b\xdc\xa8', b'\xa4 \xfb8'))(IlllIIlll()['lIlIIll'](b'\x02\x1d\x8c\xef\x19', b'b\xc9\xc6\x10'))), IlllIIlll()['lIlIIll'](b'\x80\xca/k\xac\xd4\x890t', b'\x147\xdf*'))()
-        IIllll = IIllll ^ (IIIlIIllIIlIIIl[24] * 516231 + -19017762 if IIIlIIllIIlIIIl[24] & 1 == 1 else IIIlIIllIIlIIIl[11] * 199578 + 891010)
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[7] * 30970 - IIIlIIllIIlIIIl[19] * 57081 + 6475276) == IIIlIIllIIlIIIl[4] ** 2 * 1938 + IIIlIIllIIlIIIl[4] * 29618 + -41628173:
-        lIIllllI = IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x1d\x87\n0`\x17\x90', b'k2\x9c\x8f')](IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'.S\xa7f\xa1^\xb6', b'\x1e\x8d&\xae')](IlIllIIIlIIIIII, IlllIIlll()['lIlIIll'](b'\x16\x1e\x8c5m\x01', b'J\x060]'))(IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\xed-\x99?\x95 W', b'C=~J')](IIllIlIlIIl, IlllIIlll()['lIlllIllIIIlIl'](b'\xee\x80\xac\x85\t\xf0', b'K\xdd\xf8W'))(IlllIIlll()['IIlIlllI'](b'\xc1\\H\xd8[', b'\xcc\xbd\xb7\xd5'))), IlllIIlll()['lIlIIll'](b'Z2\xefa\xc6=', b'\xbe\xc62\x8a'))() != IIlllIllIIllIIll
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[13] * 56949 - IIIlIIllIIlIIIl[0] * 63695 + 1943446
-        continue
-    elif IIllll + (((IIIlIIllIIlIIIl[9] ^ IIIlIIllIIlIIIl[8]) + (IIIlIIllIIlIIIl[9] & IIIlIIllIIlIIIl[8]) * 2) * 33376 + -9947530) == IIIlIIllIIlIIIl[31] * 8563 + IIIlIIllIIlIIIl[8] * 21140 + 2186805:
-        del lIIIlII, llIllIlIIllI, IIIlllIIIlIIII, IIllIlllIIIll, IIllIlIlIIl, IIlllIllIIllIIll, lIIllllI, llIIlIl, llIllllI, lIlIIlIll, IlIllIIIlIIIIII, IlllIllIl, lIIlIllllIlI, lIIIIIIIII
-        IIllll = IIllll ^ IIIlIIllIIlIIIl[30] * 150760 + -15690744
-        continue
-    elif IIllll + (IIIlIIllIIlIIIl[15] + IIIlIIllIIlIIIl[16] + 98246) == IIIlIIllIIlIIIl[28] * 26993 - IIIlIIllIIlIIIl[22] * 62544 + 2462341:
-        for lIlIIlIll in IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\x89l;\xc6\x80', b'#\xac\x99\x9d')](IIIlIIllIIlIIIl[9] * 125248 + -18787199 - (IIIlIIllIIlIIIl[25] ** 2 * 1637 + IIIlIIllIIlIIIl[25] * 40047 + -21116141), -(IIIlIIllIIlIIIl[15] * 40648 - IIIlIIllIIlIIIl[14] * 18892 + -7223387), -(IIIlIIllIIlIIIl[20] * 42469 + IIIlIIllIIlIIIl[13] * 8446 + -4288015)):
-            IIIllllIIll = ((IIIlIIllIIlIIIl[1] ^ IIIlIIllIIlIIIl[22]) + (IIIlIIllIIlIIIl[1] & IIIlIIllIIlIIIl[22]) * 2) * 41020 + -3760610
-            while IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'\\\xe00\x10', b'T\xb7mo')](IIIlIIllIIlIIIl[7] * 32602 + IIIlIIllIIlIIIl[11] * 58988 + -13637393):
-                if IIIllllIIll + (IIIlIIllIIlIIIl[3] * 34055 - IIIlIIllIIlIIIl[4] * 53873 + 2520885) == IIIlIIllIIlIIIl[30] * 53529 + IIIlIIllIIlIIIl[12] * 57106 + -7164053:
-                    IIIllllIIll = IIIllllIIll ^ IIIlIIllIIlIIIl[0] ** 2 * 2878 + IIIlIIllIIlIIIl[0] * 10046 + -34025144
-                    continue
-                elif IIIllllIIll + (((IIIlIIllIIlIIIl[2] ^ IIIlIIllIIlIIIl[5]) + (IIIlIIllIIlIIIl[2] & IIIlIIllIIlIIIl[5]) * 2 ^ IIIlIIllIIlIIIl[17]) * 29089 + -2286652) == ((IIIlIIllIIlIIIl[17] >> 7 & 1) << 1) + ((IIIlIIllIIlIIIl[14] >> 5 & 1) << 17) + 8151794:
-                    IIllIlllIIIll = IIIIIllIIlllIIl[IlllIIlll()['IlllIll'](b'\xf5\xdc\xf4\x97\xa7\xbb\xe9', b'\x92W\xe38\xf5\xaa\x04\xd2J\x16?e\xe3g\xddz', b';\xa9\xf2\x18\xa2-\x90\x98')](IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'c\t\x7fF_\xde\xf2', b'\xc12\xd0`')](IlIllIIIlIIIIII, IlllIIlll()['lIlllIllIIIlIl'](b'\xfb\xd0\xaf3\xe0W', b':^9\x06'))(IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'lH\xb1\xe9c\xc2\xcf', b'\n\x0fW\xa3')](llIIlIl + IlllIIlll()['lIlIIll'](b'\xa4', b'\xf8p\x11\x05') + IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xc5\xf4k', b'$D\x9c\x1d')](lIlIIlIll), IlllIIlll()['IlllIll'](b'\xe6\xaa\x8f\xbb}1', b'\x83\xc1)W>\xe8\xa1\xbe\x1e\xd3b\x0f\x0c%\x8e~', b';\xa9\xf2\x18\xa2-\x90\x99'))(IlllIIlll()['IIlIlllI'](b'\\\xd5\xf29\x0e', b'\xfa\xd2g['))), IlllIIlll()['IIlIlllI'](b'\t8\xa4\xaeDL', b'\x7f\xbb\x86\xe5'))()
-                    IIIllllIIll = IIIllllIIll ^ ((IIIlIIllIIlIIIl[30] ^ IIIlIIllIIlIIIl[11]) + (IIIlIIllIIlIIIl[30] & IIIlIIllIIlIIIl[11]) * 2 ^ IIIlIIllIIlIIIl[26]) * 60595 + -21972938
-                    continue
-                elif IIIllllIIll + (IIIlIIllIIlIIIl[19] + IIIlIIllIIlIIIl[10] + 98301) == IIIlIIllIIlIIIl[9] * 14274 + IIIlIIllIIlIIIl[18] * 18131 + -416103:
-                    lIIIlII = IIIIIllIIlllIIl[IlllIIlll()['lIlllIllIIIlIl'](b'{c\xc7Q\xe6v\xf2', b'\xa3\x01\xba\xd5')](lIIIIIIIII, IlllIIlll()['lIlIIll'](b'\xeb:\xde%\xa1zUB\xa5\xce', b'\xae\x95\xfa7'))(llIllIlIIllI)
-                    break
-                elif IIIllllIIll + (IIIlIIllIIlIIIl[27] * 586529 + -24535572) == ((IIIlIIllIIlIIIl[5] ^ IIIlIIllIIlIIIl[29]) + (IIIlIIllIIlIIIl[5] & IIIlIIllIIlIIIl[29]) * 2 ^ IIIlIIllIIlIIIl[4]) * 64833 + 2612522:
-                    if lIIllllI:
-                        IIllIlllIIIll = IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b'\xf1\x15\x9b\xdfK', b'\xc7\x8fa\x16')](((IIIlIIllIIlIIIl[7] >> 7 & 1) << 0) + ((IIIlIIllIIlIIIl[14] >> 1 & 1) << 14) + -16352)
-                    IIIllllIIll = IIIllllIIll ^ (IIIlIIllIIlIIIl[25] * 997962 + -95990898 if IIIlIIllIIlIIIl[25] & 1 == 0 else IIIlIIllIIlIIIl[1] * 935580 + 769982)
-                    continue
-                elif IIIllllIIll + (IIIlIIllIIlIIIl[3] * 176997 + -28751865 if IIIlIIllIIlIIIl[3] & 1 == 1 else IIIlIIllIIlIIIl[27] * 930703 + 884889) == (IIIlIIllIIlIIIl[27] * 824414 + -31048448 if IIIlIIllIIlIIIl[27] & 1 == 0 else IIIlIIllIIlIIIl[13] * 729313 + -1018670):
-                    IIIlllIIIlIIII = IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'00k\xff\x9aJ\x17', b'\t\n\x84\xb4')](IlllIllIl, IlllIIlll()['lIlIIll'](b'mpFg\x0bL\x80\x15\x8a', b'\xc7ym\x92'))(lIIIlII)
-                    IIIllllIIll = IIIllllIIll ^ ((IIIlIIllIIlIIIl[1] ^ IIIlIIllIIlIIIl[23]) + (IIIlIIllIIlIIIl[1] & IIIlIIllIIlIIIl[23]) * 2) * 64333 + -5701280
-                    continue
-                elif IIIllllIIll + (IIIlIIllIIlIIIl[17] * 50608 - IIIlIIllIIlIIIl[1] * 11120 + -6792474) == IIIlIIllIIlIIIl[2] ** 2 * 4048 + IIIlIIllIIlIIIl[2] * 9598 + -176166003:
-                    llIllIlIIllI = IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'6\x1d\xb9\x94\xa1', b'&\xb7\x03\xfa')]((lIIIIIllIIIlIl - llIIIlIIlI & ((IIIlIIllIIlIIIl[29] | IIIlIIllIIlIIIl[30]) - (IIIlIIllIIlIIIl[29] & IIIlIIllIIlIIIl[30])) * 31936 + -2810113 for lIIIIIllIIIlIl, llIIIlIIlI in IIIIIllIIlllIIl[IlllIIlll()['IIlIlllI'](b't\x0c\x85', b'\xcdm_\xcb')](IIIlllIIIlIIII, lIIlIllllIlI(IIIIIllIIlllIIl[IlllIIlll()['lIlIIll'](b'\x84|#', b'\xb7\x8b\xd9\xc3')](IIIlllIIIlIIII), IIllIlllIIIll))))
-                    IIIllllIIll = IIIllllIIll ^ (IIIlIIllIIlIIIl[21] * 1035112 + 754486 if IIIlIIllIIlIIIl[21] & 1 == 1 else IIIlIIllIIlIIIl[16] * 186889 + -1026778)
-                    continue
-        IIllll = IIllll ^ ((IIIlIIllIIlIIIl[18] | IIIlIIllIIlIIIl[10]) - (IIIlIIllIIlIIIl[18] & IIIlIIllIIlIIIl[10])) * 26614 + -694173
-        continue
+if __name__ == "__main__":
+    try:
+        asyncio.run(_dt40_run())
+    except KeyboardInterrupt:
+        print_warning("DT40 Web System stopped.")
